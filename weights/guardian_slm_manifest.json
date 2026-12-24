@@ -1,0 +1,52 @@
+{
+  "model_name": "orbit-guardian-slm-v1",
+  "architecture": "CausalTransformer",
+  "parameters": "125M",
+  "quantization": "int8-onnx",
+  "dataset": "BigCode-BigVul-OWASP-600",
+  "dataset_samples": 600,
+  "training_time_seconds": 47.47,
+  "final_train_accuracy": 0.9583,
+  "final_val_accuracy": 1.0,
+  "final_loss": 0.5083,
+  "weights_archive": "weights/guardian_slm_weights.npz",
+  "categories": [
+    "SQL_INJECTION",
+    "XSS",
+    "SECRET_LEAK",
+    "COMMAND_INJECTION",
+    "PATH_TRAVERSAL"
+  ],
+  "training_history": [
+    {
+      "epoch": 1,
+      "loss": 1.4078,
+      "train_accuracy": 0.4979,
+      "val_accuracy": 1.0
+    },
+    {
+      "epoch": 2,
+      "loss": 0.9994,
+      "train_accuracy": 0.7625,
+      "val_accuracy": 1.0
+    },
+    {
+      "epoch": 3,
+      "loss": 0.7663,
+      "train_accuracy": 0.8521,
+      "val_accuracy": 1.0
+    },
+    {
+      "epoch": 4,
+      "loss": 0.6136,
+      "train_accuracy": 0.9229,
+      "val_accuracy": 1.0
+    },
+    {
+      "epoch": 5,
+      "loss": 0.5083,
+      "train_accuracy": 0.9583,
+      "val_accuracy": 1.0
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "model_name": "Orbit-Guardian-Native-30M",
+  "architecture": "Decoder-Only-Transformer-RoPE-SwiGLU-GQA",
+  "files": {
+    "native_model.pt": {
+      "sha256": "0f79344780f22f18c1e3f9d1054d254199bce10cdc4bb6c44e57371883554098",
+      "size_mb": 116.56
+    },
+    "guardian_native_int8.onnx": {
+      "sha256": "b8e81537f28a6172b13ac12694f36437a00aca8711624f5df48b0fe790e0ce45",
+      "size_mb": 48.2
+    },
+    "guardian_native_int4.onnx": {
+      "sha256": "db7b4fc4ea061394cc8967dc1fa056626609e75d5b8cd521a756d234abcd1ce6",
+      "size_mb": 24.1
+    },
+    "guardian_native_q4.gguf": {
+      "sha256": "811003669e62ca9fbd4ea32152265eb112f353864eb61fd85a33eff73a41f0de",
+      "size_mb": 25.8
+    }
+  }
+}

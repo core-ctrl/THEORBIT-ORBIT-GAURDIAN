@@ -1,0 +1,32 @@
+{
+  "stage": "Stage A SFT",
+  "base_model": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+  "lora_r": 64,
+  "lora_alpha": 128,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "quantization": "4bit_nf4_double_quant",
+  "compute_dtype": "bfloat16",
+  "learning_rate": 0.0001,
+  "lr_scheduler": "cosine",
+  "warmup_ratio": 0.03,
+  "max_seq_len": 768,
+  "per_device_batch_size": 1,
+  "gradient_accumulation_steps": 32,
+  "effective_batch_size": 32,
+  "optimizer": "paged_adamw_8bit",
+  "gradient_checkpointing": true,
+  "loss_masking": "prompt_masked_with_minus_100",
+  "eval_interval": 100,
+  "save_interval": 100,
+  "total_steps": 600,
+  "vram_budget_mb": 4096
+}

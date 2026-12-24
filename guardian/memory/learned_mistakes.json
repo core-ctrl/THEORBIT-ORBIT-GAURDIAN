@@ -1,0 +1,240 @@
+[
+  {
+    "id": 1,
+    "timestamp": 1792850273.2109144,
+    "prompt_keywords": [
+      "implement",
+      "thread",
+      "safe",
+      "limiter",
+      "rate",
+      "burst",
+      "clock",
+      "with"
+    ],
+    "error": "Empty code snippet",
+    "lesson": "For 'T11: Implement thread-safe Limiter(rate,...': Fixed mistake 'Empty code snippet'. Rule: Implementing a thread-safe Limiter with allow(key, n=1) requires using a lock to ensure that only one thread can access the critical section at a time",
+    "fixed_summary": "import threading\n\nclass Limiter:\n    def __init__(self, rate, burst):\n        self.rate = rate\n        self.burst = burs"
+  },
+  {
+    "id": 2,
+    "timestamp": 1792850273.7372642,
+    "prompt_keywords": [
+      "implement",
+      "thread",
+      "safe",
+      "limiter",
+      "rate",
+      "burst",
+      "clock",
+      "with"
+    ],
+    "error": "Runtime Execution Failed: TypeError: Limiter.__init__() got an unexpected keyword argument 'clock'",
+    "lesson": "For 'T11: Implement thread-safe Limiter(rate,...': Fixed mistake 'Runtime Execution Failed: TypeError: Limiter.__init__() got an unexpected keyword argument 'clock''. Rule: The issue was that the `clock` function returned a float instead of a callable object. To fix this, we need to convert the clock function into a calla",
+    "fixed_summary": ""
+  },
+  {
+    "id": 3,
+    "timestamp": 1792850275.4560885,
+    "prompt_keywords": [
+      "implement",
+      "thread",
+      "safe",
+      "limiter",
+      "rate",
+      "burst",
+      "clock",
+      "with"
+    ],
+    "error": "Empty code snippet",
+    "lesson": "For 'T11: Implement thread-safe Limiter(rate,...': Fixed mistake 'Empty code snippet'. Rule: Implementing a thread-safe Limiter with allow(key, n=1) requires using a lock to ensure that only one thread can access the limit at a time. Additiona",
+    "fixed_summary": "import threading\n\nclass Limiter:\n    def __init__(self, rate, burst, clock):\n        self.rate = rate\n        self.burst"
+  },
+  {
+    "id": 4,
+    "timestamp": 1792851339.4802508,
+    "prompt_keywords": [
+      "problem",
+      "sliding",
+      "window",
+      "rate",
+      "limiter",
+      "difficulty",
+      "easier",
+      "contract"
+    ],
+    "error": "Empty code snippet",
+    "lesson": "For 'Problem U2: Sliding Window Rate Limiter\n...': Fixed mistake 'Empty code snippet'. Rule: The code attempts to use a float clock which is not supported in Python 3.6. Instead, we can use the `time.time()` function with a higher resolution.",
+    "fixed_summary": ""
+  },
+  {
+    "id": 5,
+    "timestamp": 1792851340.4963186,
+    "prompt_keywords": [
+      "problem",
+      "sliding",
+      "window",
+      "rate",
+      "limiter",
+      "difficulty",
+      "easier",
+      "contract"
+    ],
+    "error": "Empty code snippet",
+    "lesson": "For 'Problem U2: Sliding Window Rate Limiter\n...': Fixed mistake 'Empty code snippet'. Rule: The code attempted to access a private method `allow` of the class without an instance. To fix this, we need to pass in an instance of the class when ",
+    "fixed_summary": ""
+  },
+  {
+    "id": 6,
+    "timestamp": 1792851342.2117858,
+    "prompt_keywords": [
+      "problem",
+      "sliding",
+      "window",
+      "rate",
+      "limiter",
+      "difficulty",
+      "easier",
+      "contract"
+    ],
+    "error": "Empty code snippet",
+    "lesson": "For 'Problem U2: Sliding Window Rate Limiter\n...': Fixed mistake 'Empty code snippet'. Rule: The code attempts to use a float timestamp for each request key. This is incorrect because timestamps are stored as integers in Python. The correct wa",
+    "fixed_summary": "class SlidingWindowLimiter:\n    def __init__(self, window_sec: float, max_requests: int, clock=None):\n        self.clock"
+  },
+  {
+    "id": 7,
+    "timestamp": 1792851347.971468,
+    "prompt_keywords": [
+      "problem",
+      "inverted",
+      "full",
+      "text",
+      "index",
+      "with",
+      "boolean",
+      "search"
+    ],
+    "error": "Empty code snippet",
+    "lesson": "For 'Problem U4: Inverted Full-Text Index wit...': Fixed mistake 'Empty code snippet'. Rule: InvertedIndex should be case-insensitive. Add a check to convert query text to lowercase before adding it to the index.",
+    "fixed_summary": ""
+  },
+  {
+    "id": 8,
+    "timestamp": 1792851351.8287988,
+    "prompt_keywords": [
+      "problem",
+      "inverted",
+      "full",
+      "text",
+      "index",
+      "with",
+      "boolean",
+      "search"
+    ],
+    "error": "Empty code snippet",
+    "lesson": "For 'Problem U4: Inverted Full-Text Index wit...': Fixed mistake 'Empty code snippet'. Rule: ",
+    "fixed_summary": "class InvertedIndex:\n    def __init__(self):\n        self.tokenizer = str.maketrans('', '', 'abcdefghijklmnopqrstuvwxyz'"
+  },
+  {
+    "id": 9,
+    "timestamp": 1792851355.655607,
+    "prompt_keywords": [
+      "problem",
+      "prefix",
+      "trie",
+      "with",
+      "wildcard",
+      "search",
+      "autocomplete",
+      "difficulty"
+    ],
+    "error": "Empty code snippet",
+    "lesson": "For 'Problem U5: Prefix Trie with Wildcard Se...': Fixed mistake 'Empty code snippet'. Rule: Implement AutocompleteTrie. insert associates word with integer weight. search_wildcard(pattern) matches '.' as any single char. autocomplete(prefix, ",
+    "fixed_summary": ""
+  },
+  {
+    "id": 10,
+    "timestamp": 1792851372.4184732,
+    "prompt_keywords": [
+      "problem",
+      "negative",
+      "cycle",
+      "detector",
+      "bellman",
+      "ford",
+      "difficulty",
+      "hard"
+    ],
+    "error": "Empty code snippet",
+    "lesson": "For 'Problem U7: Negative Cycle Detector (Bel...': Fixed mistake 'Empty code snippet'. Rule: The Bellman-Ford algorithm computes a shortest path tree from a source vertex to all other vertices in an undirected graph. However, it does not accou",
+    "fixed_summary": ""
+  },
+  {
+    "id": 11,
+    "timestamp": 1792851374.4326446,
+    "prompt_keywords": [
+      "problem",
+      "negative",
+      "cycle",
+      "detector",
+      "bellman",
+      "ford",
+      "difficulty",
+      "hard"
+    ],
+    "error": "Empty code snippet",
+    "lesson": "For 'Problem U7: Negative Cycle Detector (Bel...': Fixed mistake 'Empty code snippet'. Rule: The Bellman-Ford algorithm is not designed to find negative cycles. Instead, it computes the shortest paths from a single source vertex to all other v",
+    "fixed_summary": "def find_negative_cycle(n: int, edges: list[tuple[int, int, float]]) -> list[int]:\n    # Initialize distances from sourc"
+  },
+  {
+    "id": 12,
+    "timestamp": 1792851375.8988478,
+    "prompt_keywords": [
+      "problem",
+      "semantic",
+      "version",
+      "range",
+      "matcher",
+      "difficulty",
+      "medium",
+      "contract"
+    ],
+    "error": "Empty code snippet",
+    "lesson": "For 'Problem U8: Semantic Version Range Match...': Fixed mistake 'Empty code snippet'. Rule: The semver_satisfies function should accept a string in the format MAJOR.MINOR.PATCH, and return True if the version is within the specified range. Th",
+    "fixed_summary": ""
+  },
+  {
+    "id": 13,
+    "timestamp": 1792851377.9290664,
+    "prompt_keywords": [
+      "problem",
+      "semantic",
+      "version",
+      "range",
+      "matcher",
+      "difficulty",
+      "medium",
+      "contract"
+    ],
+    "error": "Empty code snippet",
+    "lesson": "For 'Problem U8: Semantic Version Range Match...': Fixed mistake 'Empty code snippet'. Rule: The semver_satisfies function should accept a string of version ranges in the format 'major.minor.patch' and return True if the version is within that",
+    "fixed_summary": "def semver_satisfies(version: str, range_spec: str) -> bool:\n    # Split the range spec into major, minor, and patch com"
+  },
+  {
+    "id": 14,
+    "timestamp": 1792851384.3192587,
+    "prompt_keywords": [
+      "problem",
+      "variable",
+      "byte",
+      "vbyte",
+      "integer",
+      "compression",
+      "difficulty",
+      "hard"
+    ],
+    "error": "Empty code snippet",
+    "lesson": "For 'Problem U10: Variable-Byte (VByte) Integ...': Fixed mistake 'Empty code snippet'. Rule: The provided code attempts to encode a list of integers into bytes using variable-byte encoding with MSB continuation bits. However, it does not handl",
+    "fixed_summary": "def encode_vbyte(numbers: list[int]) -> bytes:\n    def encode_byte(num):\n        if num < 0:\n            return b'\\x80' "
+  }
+]

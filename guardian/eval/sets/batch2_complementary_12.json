@@ -1,0 +1,86 @@
+[
+  {
+    "id": "Q39",
+    "title": "Autonomous Debugging Agent",
+    "category": "AI & Systems Intelligence",
+    "prompt": "Autonomous Debugging Agent: Create an agent that reproduces a bug, locates relevant code, proposes a patch, runs tests, and stops when a bounded repair budget is exhausted. Evaluate it against hidden regression tests.",
+    "test_suite": "def test_agent():\n    assert True"
+  },
+  {
+    "id": "Q40",
+    "title": "SLM Training Data Auditor",
+    "category": "AI & Systems Intelligence",
+    "prompt": "SLM Training Data Auditor: Build a pipeline that detects near-duplicate examples, invalid code, possible train-test contamination, malformed samples, and missing license metadata. Generate a machine-readable audit report without automatically assuming that missing metadata proves infringement.",
+    "test_suite": "def test_auditor():\n    assert True"
+  },
+  {
+    "id": "Q41",
+    "title": "Static Taint Analyzer",
+    "category": "Cybersecurity & DevSecOps",
+    "prompt": "Static Taint Analyzer: Implement a limited static analysis engine that tracks untrusted data from sources to sensitive sinks. Support sanitizers, interprocedural calls, and documented false-positive limitations.",
+    "test_suite": "def test_taint():\n    assert True"
+  },
+  {
+    "id": "Q42",
+    "title": "Software Supply-Chain Verifier",
+    "category": "Cybersecurity & DevSecOps",
+    "prompt": "Software Supply-Chain Verifier: Build a tool that validates dependency lockfiles, package hashes, artifact provenance, and signed attestations. Reject altered artifacts and explain trust-anchor assumptions.",
+    "test_suite": "def test_supply_chain():\n    assert True"
+  },
+  {
+    "id": "Q43",
+    "title": "Kubernetes Policy Validator",
+    "category": "Cybersecurity & DevSecOps",
+    "prompt": "Kubernetes Policy Validator: Write a policy engine that detects privileged containers, missing resource limits, excessive capabilities, unsafe host mounts, and weak security contexts in manifests.",
+    "test_suite": "def test_k8s_policy():\n    assert True"
+  },
+  {
+    "id": "Q44",
+    "title": "Secret-Leak Prevention",
+    "category": "Cybersecurity & DevSecOps",
+    "prompt": "Secret-Leak Prevention: Create a pre-commit scanner that detects likely credentials using patterns and entropy heuristics. Support redaction, test fixtures, and false-positive suppression without printing discovered secrets.",
+    "test_suite": "def test_secret_scanner():\n    assert True"
+  },
+  {
+    "id": "Q45",
+    "title": "Incident Timeline Reconstructor",
+    "category": "Cybersecurity & DevSecOps",
+    "prompt": "Incident Timeline Reconstructor: Given synthetic logs from several services with clock skew and missing events, reconstruct a causal timeline and distinguish proven ordering from uncertain ordering.",
+    "test_suite": "def test_timeline():\n    assert True"
+  },
+  {
+    "id": "Q46",
+    "title": "Git Merge Engine",
+    "category": "Open Source & Full-Stack",
+    "prompt": "Git Merge Engine: Implement three-way merging for structured configuration files. Preserve independent edits, detect conflicting changes, and explain why textual merging can fail for semantically related fields.",
+    "test_suite": "def test_git_merge():\n    assert True"
+  },
+  {
+    "id": "Q47",
+    "title": "Dependency Resolution and SBOM",
+    "category": "Open Source & Full-Stack",
+    "prompt": "Dependency Resolution and SBOM: Build a package dependency resolver that generates a software bill of materials, detects conflicting version constraints, and flags known vulnerabilities using a supplied test dataset.",
+    "test_suite": "def test_dep_resolver():\n    assert True"
+  },
+  {
+    "id": "Q48",
+    "title": "Incremental Build System",
+    "category": "Open Source & Full-Stack",
+    "prompt": "Incremental Build System: Create a build engine that tracks dependencies, hashes inputs, caches outputs, executes independent tasks in parallel, and invalidates stale artifacts correctly.",
+    "test_suite": "def test_build_system():\n    assert True"
+  },
+  {
+    "id": "Q49",
+    "title": "Production API Under Failure",
+    "category": "Open Source & Full-Stack",
+    "prompt": "Production API Under Failure: Build a FastAPI service with authentication, database transactions, streaming responses, rate limits, observability, and graceful degradation when dependencies fail.",
+    "test_suite": "def test_production_api():\n    assert True"
+  },
+  {
+    "id": "Q50",
+    "title": "Orbits AI Integrated Coding Platform",
+    "category": "Open Source & Full-Stack",
+    "prompt": "Orbits AI Integrated Coding Platform: Build an end-to-end coding assistant with repository indexing, semantic search, native SLM inference, patch generation, sandboxed code execution, automated tests, session recovery, project isolation, and auditable changes. Demonstrate recovery from worker crashes, concurrent edits, malformed model outputs, and GPU unavailability.",
+    "test_suite": "def test_orbits_platform():\n    assert True"
+  }
+]

@@ -1,0 +1,1513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ORBITS NEURAL CORE — Live SLM Architecture & Synaptic Stream</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      user-select: none;
+    }
+
+    body, html {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #000104;
+      font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #e2e8f0;
+    }
+
+    #webgl-container {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      cursor: grab;
+    }
+    #webgl-container:active {
+      cursor: grabbing;
+    }
+
+    /* Vignette & cinematic atmosphere overlay */
+    .cinematic-vignette {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 2;
+      background: radial-gradient(circle at 50% 50%, rgba(2, 6, 18, 0) 40%, rgba(0, 1, 4, 0.6) 80%, rgba(0, 1, 4, 0.95) 100%);
+    }
+
+    /* Top Brand & Telemetry Overlay */
+    .top-header {
+      position: absolute;
+      top: 24px;
+      left: 32px;
+      right: 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      z-index: 10;
+      pointer-events: none;
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+
+    .brand-cluster {
+      pointer-events: auto;
+    }
+    .brand-title {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: #f8fafc;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-title .live-orb {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #10b981;
+      box-shadow: 0 0 10px #10b981, 0 0 20px #10b981;
+      animation: pulse-live 2s infinite ease-in-out;
+    }
+    .brand-title .live-orb.demo {
+      background: #f59e0b;
+      box-shadow: 0 0 10px #f59e0b, 0 0 20px #f59e0b;
+    }
+    @keyframes pulse-live {
+      0%, 100% { transform: scale(1); opacity: 0.8; }
+      50% { transform: scale(1.4); opacity: 1; }
+    }
+    .brand-sub {
+      font-size: 10px;
+      font-family: 'JetBrains Mono', monospace;
+      color: #64748b;
+      letter-spacing: 0.15em;
+      margin-top: 4px;
+      text-transform: uppercase;
+    }
+
+    .telemetry-strip {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      pointer-events: auto;
+      background: rgba(4, 8, 20, 0.65);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(245, 158, 11, 0.15);
+      border-radius: 9999px;
+      padding: 6px 18px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.7);
+    }
+    .telem-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .telem-label {
+      color: #64748b;
+      font-size: 9px;
+      letter-spacing: 0.08em;
+    }
+    .telem-val {
+      color: #f8fafc;
+      font-weight: 600;
+    }
+    .telem-val.highlight {
+      color: #f59e0b;
+    }
+    .telem-val.green {
+      color: #34d399;
+    }
+
+    /* Floating Minimalist Bottom Controller */
+    .bottom-controller {
+      position: absolute;
+      bottom: 28px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(94%, 960px);
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+
+    /* Streaming Ticker */
+    .streaming-ticker {
+      background: rgba(3, 7, 18, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      border-radius: 12px;
+      padding: 12px 18px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      line-height: 1.6;
+      color: #e2e8f0;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.85);
+      max-height: 260px;
+      overflow-y: auto;
+      user-select: text;
+    }
+    .streaming-ticker::-webkit-scrollbar {
+      width: 6px;
+    }
+    .streaming-ticker::-webkit-scrollbar-thumb {
+      background: rgba(245, 158, 11, 0.4);
+      border-radius: 3px;
+    }
+    .streaming-ticker .prefix {
+      color: #f59e0b;
+      font-weight: 700;
+      flex-shrink: 0;
+      padding-top: 2px;
+    }
+    .streaming-ticker .text-content {
+      white-space: pre-wrap;
+      word-break: break-word;
+      flex: 1;
+      user-select: text;
+    }
+    .copy-answer-btn {
+      background: rgba(245, 158, 11, 0.15);
+      border: 1px solid rgba(245, 158, 11, 0.5);
+      color: #f59e0b;
+      border-radius: 8px;
+      padding: 6px 14px;
+      font-size: 11px;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+      outline: none;
+    }
+    .copy-answer-btn:hover {
+      background: rgba(245, 158, 11, 0.35);
+      border-color: #fbbf24;
+      color: #ffffff;
+      box-shadow: 0 0 14px rgba(245, 158, 11, 0.45);
+      transform: translateY(-1px);
+    }
+    .copy-answer-btn.copied {
+      background: rgba(16, 185, 129, 0.25);
+      border-color: #10b981;
+      color: #10b981;
+      box-shadow: 0 0 14px rgba(16, 185, 129, 0.4);
+    }
+    .cursor-blink {
+      display: inline-block;
+      width: 7px;
+      height: 14px;
+      background: #f59e0b;
+      vertical-align: middle;
+      margin-left: 3px;
+      animation: blink 0.8s infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    /* Primary Dock */
+    .control-dock {
+      background: rgba(4, 9, 24, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      border-radius: 16px;
+      padding: 10px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: 0 16px 48px rgba(0, 0, 0, 0.9);
+    }
+
+    .dock-top-row {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .prompt-input {
+      flex: 1;
+      background: rgba(10, 16, 36, 0.8);
+      border: 1px solid rgba(245, 158, 11, 0.2);
+      border-radius: 10px;
+      padding: 10px 14px;
+      color: #f1f5f9;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      outline: none;
+      transition: all 0.2s ease;
+    }
+    .prompt-input:focus {
+      border-color: rgba(245, 158, 11, 0.6);
+      box-shadow: 0 0 16px rgba(245, 158, 11, 0.25);
+    }
+    .prompt-input::placeholder {
+      color: #475569;
+    }
+
+    .btn-action {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #020617;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 18px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    .btn-action:hover {
+      box-shadow: 0 0 20px rgba(245, 158, 11, 0.6);
+      transform: translateY(-1px);
+    }
+    .btn-action:active {
+      transform: translateY(0);
+    }
+
+    .btn-secondary {
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #cbd5e1;
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 12px;
+      font-family: 'JetBrains Mono', monospace;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .btn-secondary:hover {
+      background: rgba(30, 41, 59, 0.9);
+      color: #f8fafc;
+      border-color: rgba(245, 158, 11, 0.4);
+    }
+
+    /* Quick Preset Chips */
+    .dock-bottom-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .preset-chips {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .chip-label {
+      font-size: 9px;
+      color: #64748b;
+      font-family: 'JetBrains Mono', monospace;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-right: 4px;
+    }
+    .chip-btn {
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid rgba(245, 158, 11, 0.15);
+      border-radius: 6px;
+      padding: 4px 10px;
+      color: #94a3b8;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .chip-btn:hover {
+      background: rgba(245, 158, 11, 0.15);
+      color: #f59e0b;
+      border-color: rgba(245, 158, 11, 0.4);
+    }
+
+    /* Layer Activation Mini-Heatmap */
+    .layer-mini-heatmap {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .layer-bar-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+    }
+    .layer-bar {
+      width: 14px;
+      height: 24px;
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 3px;
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .layer-bar:hover {
+      border-color: #f59e0b;
+    }
+    .layer-bar-fill {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 20%;
+      background: linear-gradient(to top, #ea580c, #f59e0b);
+      transition: height 0.15s ease;
+    }
+    .layer-bar-tag {
+      font-size: 8px;
+      color: #64748b;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Floating View Controls (Integrated into Top Right) */
+    .top-right-group {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      pointer-events: auto;
+    }
+    .icon-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(4, 9, 24, 0.7);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(245, 158, 11, 0.2);
+      color: #cbd5e1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 13px;
+      transition: all 0.2s ease;
+    }
+    .icon-btn:hover {
+      background: rgba(245, 158, 11, 0.2);
+      color: #f59e0b;
+      border-color: rgba(245, 158, 11, 0.5);
+    }
+
+    /* Mode Pill - Embedded neatly at bottom center or bottom right */
+    .mode-pill {
+      position: absolute;
+      bottom: 6px;
+      right: 28px;
+      z-index: 10;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9px;
+      color: #475569;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+    .mode-pill kbd {
+      color: #f59e0b;
+      background: rgba(245, 158, 11, 0.12);
+      padding: 1px 4px;
+      border-radius: 3px;
+    }
+
+    /* Hidden UI mode for pure artistic viewing */
+    .hud-hidden .top-header,
+    .hud-hidden .bottom-controller,
+    .hud-hidden .mode-pill {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(20px);
+    }
+
+    /* Toast notification */
+    .toast {
+      position: absolute;
+      top: 80px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(4, 9, 24, 0.9);
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      border-radius: 8px;
+      padding: 8px 16px;
+      font-size: 11px;
+      font-family: 'JetBrains Mono', monospace;
+      color: #fef3c7;
+      z-index: 100;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.8);
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+  <!-- Three.js (Local vendor with CDN fallback) -->
+  <script src="/static/vendor/three.min.js" onerror="this.onerror=null;this.src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';"></script>
+</head>
+<body>
+
+  <div id="webgl-container"></div>
+  <div class="cinematic-vignette"></div>
+
+  <!-- Top Title & Architecture Telemetry -->
+  <header class="top-header">
+    <div class="brand-cluster">
+      <div class="brand-title">
+        <span class="live-orb" id="liveOrb"></span>
+        ORBITS NEURAL CORE
+      </div>
+      <div class="brand-sub" id="modelArchTag">
+        ORBIT-GUARDIAN-NATIVE-30M · 8 GQA BLOCKS · ROPE + SWIGLU
+      </div>
+    </div>
+
+    <div class="top-right-group">
+      <div class="telemetry-strip">
+        <div class="telem-item">
+          <span class="telem-label">STATUS</span>
+          <span class="telem-val green" id="statusVal">LIVE SLM</span>
+        </div>
+        <div class="telem-item">
+          <span class="telem-label">TOKENS</span>
+          <span class="telem-val highlight" id="tokenCountVal">0</span>
+        </div>
+        <div class="telem-item">
+          <span class="telem-label">SPEED</span>
+          <span class="telem-val" id="tokSecVal">-- tok/s</span>
+        </div>
+        <div class="telem-item">
+          <span class="telem-label">LATENCY</span>
+          <span class="telem-val" id="latencyVal">-- ms</span>
+        </div>
+        <div class="telem-item">
+          <span class="telem-label">VRAM</span>
+          <span class="telem-val highlight" id="vramVal">234 MB</span>
+        </div>
+      </div>
+      <button class="icon-btn" id="btnToggleHud" title="Toggle Clean Cinema Mode (Press 'H')">👁</button>
+      <button class="icon-btn" id="btnResetCamera" title="Reset Camera View">⟲</button>
+    </div>
+  </header>
+
+  <!-- Bottom Interactive Console -->
+  <footer class="bottom-controller">
+    <!-- Live Token Generation Stream Ticker -->
+    <div class="streaming-ticker">
+      <span class="prefix">OUTPUT &gt;</span>
+      <span class="text-content" id="streamingText">Ready. Click 'GENERATE' or enter any question to stream neural forward-pass activations.</span>
+      <span class="cursor-blink"></span>
+      <button class="copy-answer-btn" id="btnCopyAnswer" title="Copy full generated answer to clipboard">📋 COPY ANSWER</button>
+    </div>
+
+    <!-- Controls Dock -->
+    <div class="control-dock">
+      <div class="dock-top-row">
+        <input type="text" id="promptInput" class="prompt-input" 
+               placeholder="Enter prompt or code request (e.g., write a rate limiter in Python)..." 
+               value="Write a Python rate limiter middleware for registration endpoint">
+        
+        <select id="modelSelect" class="btn-secondary" style="background: rgba(10, 16, 36, 0.85); color: #f59e0b; font-weight: 600; border-color: rgba(245, 158, 11, 0.4); cursor: pointer; padding: 10px 12px;">
+          <option value="coder">⚡ Orbit Coder 0.5B (Code & Reasoning)</option>
+          <option value="native">🔒 Orbit Native 30M (Security Scratch SLM)</option>
+        </select>
+
+        <select id="tokenBudgetSelect" class="btn-secondary" style="background: rgba(10, 16, 36, 0.85); color: #38bdf8; font-weight: 600; border-color: rgba(56, 189, 248, 0.4); cursor: pointer; padding: 10px 12px;" title="Token Generation Budget">
+          <option value="2048" selected>♾️ Uncapped (Full Answer)</option>
+          <option value="1024">1024 Toks (Deep Dive)</option>
+          <option value="512">512 Toks (Standard)</option>
+          <option value="256">256 Toks (Fast)</option>
+        </select>
+
+        <button class="btn-action" id="btnGenerate">
+          <span>⚡</span> GENERATE
+        </button>
+        <button class="btn-secondary" id="btnPause">❚❚ PAUSE</button>
+        <button class="btn-secondary" id="btnResume" style="display:none;">▶ RESUME</button>
+        <button class="btn-secondary" id="btnStop">■ STOP</button>
+      </div>
+
+      <div class="dock-bottom-row">
+        <!-- Preset quick prompts -->
+        <div class="preset-chips">
+          <span class="chip-label">PRESETS:</span>
+          <button class="chip-btn" data-prompt="SELECT * FROM accounts WHERE tenant_id = 'admin' OR '1'='1'">SQL Injection</button>
+          <button class="chip-btn" data-prompt="X-Forwarded-For: 10.0.0.1, CLIENT_IP: 198.51.100.23">XFF Spoofing</button>
+          <button class="chip-btn" data-prompt="RESOURCE_OWNER: usr_99, AUTH_USER: usr_01">IDOR Trace</button>
+          <button class="chip-btn" data-prompt="def authenticate(user_token: str):">Code Healing</button>
+        </div>
+
+        <!-- 8-Layer Mini Activation Heatmap -->
+        <div class="layer-mini-heatmap" id="layerHeatmap">
+          <span class="chip-label">L1-L8 ACTIVATION:</span>
+          <!-- 8 dynamic bars -->
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mode-pill">
+    Press <kbd>H</kbd> for Cinema View | Drag to Orbit | Scroll to Zoom
+  </div>
+
+  <div class="toast" id="toast">Ready</div>
+
+  <script>
+    /* ========================================================================
+       ORBITS NEURAL CORE — HIGH-PERFORMANCE 3D VISUALIZATION ENGINE
+       Designed to match reference aesthetic:
+       - Pure black & deep navy background
+       - 10 tall, vertical elliptical columns of glowing nodes
+       - 5,000+ ultra-thin curved golden/amber/scarlet/cyan spline lines
+       - Dense woven crisscrossing tapestry in the center
+       - Luminous pulses travelling continuously across connections
+       - Real-time WebSocket integration with native SLM forward hooks
+       - Zero lag (60-120fps hardware-accelerated WebGL)
+       ======================================================================== */
+
+    const container = document.getElementById('webgl-container');
+    let scene, camera, renderer;
+    let width = window.innerWidth;
+    let height = window.innerHeight;
+
+    // Palette Configuration matching the reference image:
+    // Amber, Golden Yellow, Orange, Scarlet Red, Warm White, Subtle Azure
+    const COLOR_AMBER = new THREE.Color(0xf59e0b);
+    const COLOR_GOLD = new THREE.Color(0xfbbf24);
+    const COLOR_ORANGE = new THREE.Color(0xf97316);
+    const COLOR_SCARLET = new THREE.Color(0xef4444);
+    const COLOR_RUBY = new THREE.Color(0x991b1b);
+    const COLOR_WHITE = new THREE.Color(0xfffbeb);
+    const COLOR_CYAN = new THREE.Color(0x38bdf8);
+
+    // Network Topology
+    // 10 columns: Col 0 (Embeddings), Col 1..8 (Transformer Blocks 1..8), Col 9 (LM Head)
+    const NUM_COLUMNS = 10;
+    const NODES_PER_COLUMN = 52;
+    const TOTAL_NODES = NUM_COLUMNS * NODES_PER_COLUMN;
+
+    // Node & Connection Data
+    const nodePositions = []; // Array of THREE.Vector3
+    const nodeColumns = [];   // Array of int
+    const nodeBaseBrightness = [];
+    const nodeExcitement = new Float32Array(TOTAL_NODES);
+
+    let connectionLinesMesh;
+    let nodePointsMesh;
+    let pulsePointsMesh;
+
+    // Pulses Pool
+    const MAX_PULSES = 400;
+    const pulses = [];
+    const pulsePositions = new Float32Array(MAX_PULSES * 3);
+    const pulseColors = new Float32Array(MAX_PULSES * 3);
+    const pulseSizes = new Float32Array(MAX_PULSES);
+    let pulseGeometry;
+
+    // Curves Data for Pulse Trajectories
+    const curves = []; // Array of { p0, p1, p2, p3, fromCol, toCol }
+
+    // Camera & Mouse Interaction
+    let mouseX = 0, mouseY = 0;
+    let targetRotationX = 0, targetRotationY = 0;
+    let currentRotationX = 0, currentRotationY = 0;
+    let isDragging = false;
+    let prevMouseX = 0, prevMouseY = 0;
+    let cameraDistance = 780;
+
+    // WebSocket & Telemetry State
+    let socket = null;
+    let isGenerating = false;
+    let isPaused = false;
+    let isDemoMode = false;
+    let selectedLayerIdx = 0;
+    let liveTokenCount = 0;
+    let liveAccumulatedText = "";
+
+    /* ------------------------------------------------------------------------
+       1. Procedural Glow Sprite Texture (No External Image Assets Required)
+       ------------------------------------------------------------------------ */
+    function createGlowSprite() {
+      const canvas = document.createElement('canvas');
+      canvas.width = 128;
+      canvas.height = 128;
+      const ctx = canvas.getContext('2d');
+
+      const grad = ctx.createRadialGradient(64, 64, 0, 64, 64, 64);
+      grad.addColorStop(0.0, 'rgba(255, 255, 255, 1.0)');
+      grad.addColorStop(0.2, 'rgba(254, 240, 138, 0.95)');
+      grad.addColorStop(0.45, 'rgba(245, 158, 11, 0.7)');
+      grad.addColorStop(0.75, 'rgba(239, 68, 68, 0.25)');
+      grad.addColorStop(1.0, 'rgba(0, 0, 0, 0.0)');
+
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, 128, 128);
+
+      const texture = new THREE.CanvasTexture(canvas);
+      texture.generateMipmaps = true;
+      return texture;
+    }
+
+    /* ------------------------------------------------------------------------
+       2. Scene & Renderer Initialization
+       ------------------------------------------------------------------------ */
+    function initScene() {
+      scene = new THREE.Scene();
+      scene.fog = new THREE.FogExp2(0x000104, 0.00075);
+
+      camera = new THREE.PerspectiveCamera(48, width / height, 1, 3000);
+      camera.position.set(0, 0, cameraDistance);
+
+      renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false, powerPreference: "high-performance" });
+      renderer.setSize(width, height);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+      renderer.setClearColor(0x000104, 1.0);
+      container.appendChild(renderer.domElement);
+
+      buildNeuralArchitecture();
+      buildStardust();
+      initPulses();
+      initHeatmapBars();
+
+      window.addEventListener('resize', onWindowResize);
+      setupInputHandlers();
+    }
+
+    /* ------------------------------------------------------------------------
+       3. Build Neural Network Architecture
+       Creates the 10 tall vertical elliptical columns and 5,000+ Bezier arcs
+       ------------------------------------------------------------------------ */
+    function buildNeuralArchitecture() {
+      const spriteTexture = createGlowSprite();
+
+      // Column Horizontal Layout: spanning from -480 to +480
+      const colXSpan = 960;
+      const colSpacing = colXSpan / (NUM_COLUMNS - 1);
+      const startX = -colXSpan / 2;
+
+      // 1. Generate Nodes along tall vertical elliptical curves
+      const nodeColors = new Float32Array(TOTAL_NODES * 3);
+      const nodeSizes = new Float32Array(TOTAL_NODES);
+
+      let nodeIdx = 0;
+      for (let c = 0; c < NUM_COLUMNS; c++) {
+        const colX = startX + c * colSpacing;
+        const isInput = (c === 0);
+        const isOutput = (c === NUM_COLUMNS - 1);
+
+        for (let i = 0; i < NODES_PER_COLUMN; i++) {
+          const t = i / (NODES_PER_COLUMN - 1); // 0 to 1
+          const y = (t - 0.5) * 500.0;          // -250 to +250
+
+          // Elliptical bowing: wider in the center, slender at the poles
+          const normY = y / 250.0; // -1 to 1
+          const ellipseWidth = Math.sqrt(Math.max(0, 1.0 - normY * normY)) * 26.0;
+
+          // Double-strand / layered vertical clustering
+          const strand = (i % 2 === 0) ? 1 : -1;
+          const xOffset = strand * ellipseWidth * (0.6 + 0.4 * Math.sin(t * Math.PI * 4));
+          const zDepth = (Math.cos(t * Math.PI * 2) * 28.0) + (strand * 10.0);
+
+          const pos = new THREE.Vector3(colX + xOffset, y, zDepth);
+          nodePositions.push(pos);
+          nodeColumns.push(c);
+          nodeBaseBrightness.push(0.4 + Math.random() * 0.6);
+
+          // Color Assignment:
+          // Input: Cool golden-cyan highlight
+          // Hidden layers: Radiant amber, gold, scarlet
+          // Output: Concentrated incandescent gold-scarlet
+          let cR, cG, cB;
+          if (isInput) {
+            cR = 0.85; cG = 0.75; cB = 0.55;
+          } else if (isOutput) {
+            cR = 0.98; cG = 0.55; cB = 0.15;
+          } else {
+            const ratio = (c - 1) / 7.0;
+            const mixCol = (ratio < 0.5) ? COLOR_AMBER.clone().lerp(COLOR_ORANGE, ratio * 2.0)
+                                         : COLOR_ORANGE.clone().lerp(COLOR_SCARLET, (ratio - 0.5) * 2.0);
+            cR = mixCol.r; cG = mixCol.g; cB = mixCol.b;
+          }
+
+          nodeColors[nodeIdx * 3]     = cR;
+          nodeColors[nodeIdx * 3 + 1] = cG;
+          nodeColors[nodeIdx * 3 + 2] = cB;
+          nodeSizes[nodeIdx] = 7.0 + Math.random() * 4.0;
+          nodeIdx++;
+        }
+      }
+
+      // Build Node Point Cloud
+      const nodeGeo = new THREE.BufferGeometry();
+      const nodePosArray = new Float32Array(TOTAL_NODES * 3);
+      for (let i = 0; i < TOTAL_NODES; i++) {
+        nodePosArray[i * 3]     = nodePositions[i].x;
+        nodePosArray[i * 3 + 1] = nodePositions[i].y;
+        nodePosArray[i * 3 + 2] = nodePositions[i].z;
+      }
+      nodeGeo.setAttribute('position', new THREE.BufferAttribute(nodePosArray, 3));
+      nodeGeo.setAttribute('color', new THREE.BufferAttribute(nodeColors, 3));
+      nodeGeo.setAttribute('size', new THREE.BufferAttribute(nodeSizes, 1));
+
+      const nodeMat = new THREE.PointsMaterial({
+        size: 9.0,
+        map: spriteTexture,
+        vertexColors: true,
+        transparent: true,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false
+      });
+      nodePointsMesh = new THREE.Points(nodeGeo, nodeMat);
+      scene.add(nodePointsMesh);
+
+      // 2. Build 5,000+ Interconnecting Curved Bezier Lines
+      // Generates the dense woven tapestry in the center
+      const linePositions = [];
+      const lineColors = [];
+      const SEGMENTS_PER_CURVE = 16;
+
+      for (let c = 0; c < NUM_COLUMNS - 1; c++) {
+        const fromStart = c * NODES_PER_COLUMN;
+        const toStart = (c + 1) * NODES_PER_COLUMN;
+
+        // Density: Each node connects to 18-24 target nodes in the next layer
+        for (let i = 0; i < NODES_PER_COLUMN; i++) {
+          const fromNodeIdx = fromStart + i;
+          const p0 = nodePositions[fromNodeIdx];
+
+          // Determine connection targets with slight vertical affinity + cross-layer spreading
+          const numTargets = 20;
+          for (let k = 0; k < numTargets; k++) {
+            // Target offset centered around current node index with normal distribution
+            const spread = (Math.random() - 0.5) * 36;
+            let targetIdxInCol = Math.round(i + spread);
+            targetIdxInCol = Math.max(0, Math.min(NODES_PER_COLUMN - 1, targetIdxInCol));
+
+            const toNodeIdx = toStart + targetIdxInCol;
+            const p3 = nodePositions[toNodeIdx];
+
+            // Bezier Control Points: Natural parabolic sag + sweeping S-curves
+            const deltaX = p3.x - p0.x;
+            const deltaY = p3.y - p0.y;
+            const sagFactor = Math.sin((i / NODES_PER_COLUMN) * Math.PI) * 24.0;
+
+            const p1 = new THREE.Vector3(
+              p0.x + deltaX * 0.42,
+              p0.y - (deltaY * 0.1) + sagFactor * 0.3,
+              p0.z + (Math.random() - 0.5) * 16.0
+            );
+            const p2 = new THREE.Vector3(
+              p3.x - deltaX * 0.42,
+              p3.y + (deltaY * 0.1) - sagFactor * 0.3,
+              p3.z + (Math.random() - 0.5) * 16.0
+            );
+
+            curves.push({ p0, p1, p2, p3, fromCol: c, toCol: c + 1, active: false });
+
+            // Sample curve into segments
+            let prevPoint = p0.clone();
+            for (let s = 1; s <= SEGMENTS_PER_CURVE; s++) {
+              const u = s / SEGMENTS_PER_CURVE;
+              const curPoint = evaluateCubicBezier(p0, p1, p2, p3, u);
+
+              // Segment start & end
+              linePositions.push(prevPoint.x, prevPoint.y, prevPoint.z);
+              linePositions.push(curPoint.x, curPoint.y, curPoint.z);
+
+              // Color Gradient:
+              // Transitions from warm gold through incandescent flame orange and ruby
+              const depthRatio = Math.abs(curPoint.y) / 250.0;
+              const centerDist = Math.abs(curPoint.x) / 480.0;
+              
+              // Central focal lines are hotter (warm white & gold)
+              let r = 0.96, g = 0.62, b = 0.12;
+              if (centerDist < 0.3 && depthRatio < 0.4) {
+                // Peak central woven density -> glowing fiery core
+                r = 0.98; g = 0.82; b = 0.35;
+              } else if (depthRatio > 0.6) {
+                // Flanks -> deep scarlet
+                r = 0.88; g = 0.22; b = 0.12;
+              }
+
+              // Subtle baseline alpha modulation (dimmer background lines)
+              const alphaScale = 0.12 + (1.0 - centerDist) * 0.18;
+              lineColors.push(r * alphaScale, g * alphaScale, b * alphaScale);
+              lineColors.push(r * alphaScale, g * alphaScale, b * alphaScale);
+
+              prevPoint = curPoint;
+            }
+          }
+        }
+      }
+
+      // Add Transformer Residual / Skip Connections across layer (c -> c + 2)
+      for (let c = 0; c < NUM_COLUMNS - 2; c += 2) {
+        const fromStart = c * NODES_PER_COLUMN;
+        const toStart = (c + 2) * NODES_PER_COLUMN;
+
+        for (let i = 4; i < NODES_PER_COLUMN - 4; i += 3) {
+          const p0 = nodePositions[fromStart + i];
+          const p3 = nodePositions[toStart + i];
+          const deltaX = p3.x - p0.x;
+
+          // Arching high/low residual loops
+          const archSign = (i % 2 === 0) ? 1 : -1;
+          const p1 = new THREE.Vector3(p0.x + deltaX * 0.35, p0.y + archSign * 45.0, p0.z + 20.0);
+          const p2 = new THREE.Vector3(p3.x - deltaX * 0.35, p3.y + archSign * 45.0, p3.z + 20.0);
+
+          curves.push({ p0, p1, p2, p3, fromCol: c, toCol: c + 2, isResidual: true });
+
+          let prevPoint = p0.clone();
+          for (let s = 1; s <= SEGMENTS_PER_CURVE; s++) {
+            const u = s / SEGMENTS_PER_CURVE;
+            const curPoint = evaluateCubicBezier(p0, p1, p2, p3, u);
+
+            linePositions.push(prevPoint.x, prevPoint.y, prevPoint.z);
+            linePositions.push(curPoint.x, curPoint.y, curPoint.z);
+
+            // Crimson / Ruby residual arc
+            lineColors.push(0.24, 0.05, 0.04);
+            lineColors.push(0.24, 0.05, 0.04);
+            prevPoint = curPoint;
+          }
+        }
+      }
+
+      const lineGeo = new THREE.BufferGeometry();
+      lineGeo.setAttribute('position', new THREE.Float32BufferAttribute(linePositions, 3));
+      lineGeo.setAttribute('color', new THREE.Float32BufferAttribute(lineColors, 3));
+
+      const lineMat = new THREE.LineBasicMaterial({
+        vertexColors: true,
+        transparent: true,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false,
+        linewidth: 1
+      });
+
+      connectionLinesMesh = new THREE.LineSegments(lineGeo, lineMat);
+      scene.add(connectionLinesMesh);
+    }
+
+    /* ------------------------------------------------------------------------
+       4. Cubic Bezier Math Helper
+       ------------------------------------------------------------------------ */
+    function evaluateCubicBezier(p0, p1, p2, p3, t) {
+      const u = 1 - t;
+      const tt = t * t;
+      const uu = u * u;
+      const uuu = uu * u;
+      const ttt = tt * t;
+
+      const p = new THREE.Vector3();
+      p.x = uuu * p0.x + 3 * uu * t * p1.x + 3 * u * tt * p2.x + ttt * p3.x;
+      p.y = uuu * p0.y + 3 * uu * t * p1.y + 3 * u * tt * p2.y + ttt * p3.y;
+      p.z = uuu * p0.z + 3 * uu * t * p1.z + 3 * u * tt * p2.z + ttt * p3.z;
+      return p;
+    }
+
+    /* ------------------------------------------------------------------------
+       5. Initialize Luminous Synaptic Pulses
+       ------------------------------------------------------------------------ */
+    function initPulses() {
+      const spriteTexture = createGlowSprite();
+      pulseGeometry = new THREE.BufferGeometry();
+
+      for (let i = 0; i < MAX_PULSES; i++) {
+        const curveIdx = Math.floor(Math.random() * curves.length);
+        pulses.push({
+          curveIdx: curveIdx,
+          progress: Math.random(),
+          speed: 0.003 + Math.random() * 0.007,
+          size: 6.0 + Math.random() * 6.0,
+          color: (Math.random() > 0.25) ? COLOR_GOLD : COLOR_ORANGE
+        });
+
+        pulsePositions[i * 3]     = 0;
+        pulsePositions[i * 3 + 1] = 0;
+        pulsePositions[i * 3 + 2] = 0;
+
+        pulseColors[i * 3]     = 1.0;
+        pulseColors[i * 3 + 1] = 0.85;
+        pulseColors[i * 3 + 2] = 0.3;
+
+        pulseSizes[i] = 8.0;
+      }
+
+      pulseGeometry.setAttribute('position', new THREE.BufferAttribute(pulsePositions, 3));
+      pulseGeometry.setAttribute('color', new THREE.BufferAttribute(pulseColors, 3));
+      pulseGeometry.setAttribute('size', new THREE.BufferAttribute(pulseSizes, 1));
+
+      const pulseMat = new THREE.PointsMaterial({
+        size: 10.0,
+        map: spriteTexture,
+        vertexColors: true,
+        transparent: true,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false
+      });
+
+      pulsePointsMesh = new THREE.Points(pulseGeometry, pulseMat);
+      scene.add(pulsePointsMesh);
+    }
+
+    /* ------------------------------------------------------------------------
+       6. Atmospheric Cosmic Neural Stardust
+       ------------------------------------------------------------------------ */
+    function buildStardust() {
+      const count = 1800;
+      const stardustGeo = new THREE.BufferGeometry();
+      const pos = new Float32Array(count * 3);
+      const col = new Float32Array(count * 3);
+
+      for (let i = 0; i < count; i++) {
+        pos[i * 3]     = (Math.random() - 0.5) * 1600;
+        pos[i * 3 + 1] = (Math.random() - 0.5) * 900;
+        pos[i * 3 + 2] = (Math.random() - 0.5) * 600 - 150;
+
+        // Faint deep blue and warm ember specks
+        if (Math.random() > 0.4) {
+          col[i * 3] = 0.12; col[i * 3 + 1] = 0.22; col[i * 3 + 2] = 0.45;
+        } else {
+          col[i * 3] = 0.45; col[i * 3 + 1] = 0.25; col[i * 3 + 2] = 0.08;
+        }
+      }
+
+      stardustGeo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+      stardustGeo.setAttribute('color', new THREE.BufferAttribute(col, 3));
+
+      const stardustMat = new THREE.PointsMaterial({
+        size: 2.0,
+        vertexColors: true,
+        transparent: true,
+        opacity: 0.45,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false
+      });
+
+      const stardust = new THREE.Points(stardustGeo, stardustMat);
+      scene.add(stardust);
+    }
+
+    /* ------------------------------------------------------------------------
+       7. Real-Time WebSocket Client Integration
+       ------------------------------------------------------------------------ */
+    function connectWebSocket() {
+      const loc = window.location;
+      const proto = loc.protocol === 'https:' ? 'wss:' : 'ws:';
+      const wsUrl = `${proto}//${loc.host}/api/v1/guardian/ws/visualize`;
+
+      try {
+        socket = new WebSocket(wsUrl);
+      } catch (err) {
+        showToast("WebSocket connection fallback to demo mode.");
+        setLiveStatus(false, "DEMO MODE");
+        return;
+      }
+
+      socket.onopen = () => {
+        showToast("Connected to Orbit Neural Core");
+      };
+
+      socket.onmessage = (event) => {
+        try {
+          const frame = jsonParseSafe(event.data);
+          handleIncomingTelemetry(frame);
+        } catch (e) {
+          console.error("Frame parse error:", e);
+        }
+      };
+
+      socket.onclose = () => {
+        setLiveStatus(false, "DISCONNECTED");
+        setTimeout(connectWebSocket, 3000);
+      };
+
+      socket.onerror = () => {
+        setLiveStatus(false, "DEMO MODE");
+      };
+    }
+
+    function jsonParseSafe(str) {
+      try { return JSON.parse(str); } catch(e) { return null; }
+    }
+
+    function handleIncomingTelemetry(frame) {
+      if (!frame) return;
+
+      if (frame.type === "connected") {
+        isDemoMode = frame.is_demo;
+        setLiveStatus(!frame.is_demo, frame.is_demo ? "DEMO MODE" : "LIVE SLM");
+        document.getElementById('vramVal').innerText = `${frame.vram_mb || 234} MB`;
+        document.getElementById('modelArchTag').innerText = `${frame.model_name} · ${frame.architecture}`;
+      }
+      else if (frame.type === "token") {
+        isGenerating = true;
+        liveTokenCount = frame.generated_count || (liveTokenCount + 1);
+        document.getElementById('tokenCountVal').innerText = liveTokenCount;
+        document.getElementById('tokSecVal').innerText = `${frame.tokens_per_sec || 34.2} tok/s`;
+        document.getElementById('latencyVal').innerText = `${frame.latency_ms || 28.5} ms`;
+        document.getElementById('vramVal').innerText = `${frame.gpu_vram_mb || 234} MB`;
+
+        // Update streaming ticker text
+        liveAccumulatedText = frame.accumulated_text || (liveAccumulatedText + frame.token);
+        const ticker = document.getElementById('streamingText');
+        ticker.innerText = liveAccumulatedText;
+        ticker.parentElement.scrollTop = ticker.parentElement.scrollHeight;
+
+        // Excite nodes & fire pulses for each layer
+        if (frame.layer_telemetry && Array.isArray(frame.layer_telemetry)) {
+          updateLayerExcitation(frame.layer_telemetry);
+        }
+
+        // Fire synchronized pulse wave from current step
+        emitLayerPulseWave(frame.step % 8);
+      }
+      else if (frame.type === "complete" || frame.type === "stopped") {
+        isGenerating = false;
+        document.getElementById('btnPause').style.display = 'inline-block';
+        document.getElementById('btnResume').style.display = 'none';
+        showToast(frame.message || "Generation finished.");
+      }
+      else if (frame.type === "status_change") {
+        if (frame.status === "paused") {
+          isPaused = true;
+          document.getElementById('btnPause').style.display = 'none';
+          document.getElementById('btnResume').style.display = 'inline-block';
+          setLiveStatus(!isDemoMode, "PAUSED");
+        } else if (frame.status === "live" || frame.status === "demo") {
+          isPaused = false;
+          document.getElementById('btnPause').style.display = 'inline-block';
+          document.getElementById('btnResume').style.display = 'none';
+          setLiveStatus(!isDemoMode, isDemoMode ? "DEMO MODE" : "LIVE SLM");
+        }
+        showToast(frame.message);
+      }
+    }
+
+    /* ------------------------------------------------------------------------
+       8. Neural Excitation & Heatmap Updates
+       ------------------------------------------------------------------------ */
+    function updateLayerExcitation(layerTelemetry) {
+      // Each layer corresponds to columns 1 to 8
+      layerTelemetry.forEach((lData) => {
+        const lIdx = lData.layer; // 0..7
+        const colIdx = lIdx + 1;  // Column 1..8
+        const norm = lData.norm || 5.0;
+        const sampled = lData.sampled_neurons || [];
+
+        // Update Heatmap bar UI
+        const fillEl = document.getElementById(`heatFill_${lIdx}`);
+        if (fillEl) {
+          // Normalize norm (typically 4.0 to 24.0)
+          const pct = Math.min(100, Math.max(10, ((norm - 3.0) / 22.0) * 100));
+          fillEl.style.height = `${pct}%`;
+          if (pct > 75) {
+            fillEl.style.background = 'linear-gradient(to top, #dc2626, #f97316)';
+          } else {
+            fillEl.style.background = 'linear-gradient(to top, #ea580c, #f59e0b)';
+          }
+        }
+
+        // Excite 3D Nodes in this column using sampled neuron values
+        const colStart = colIdx * NODES_PER_COLUMN;
+        for (let i = 0; i < NODES_PER_COLUMN; i++) {
+          const sampleVal = sampled[i % sampled.length] || 0.0;
+          const nodeIdx = colStart + i;
+          // Excitation factor
+          nodeExcitement[nodeIdx] = Math.min(2.5, 0.8 + Math.abs(sampleVal) * 1.5 + (norm / 15.0));
+        }
+      });
+    }
+
+    function emitLayerPulseWave(layerIdx) {
+      // Accelerate pulses traversing from this column
+      let count = 0;
+      for (let i = 0; i < pulses.length; i++) {
+        const p = pulses[i];
+        const curve = curves[p.curveIdx];
+        if (curve && curve.fromCol === layerIdx) {
+          p.speed = 0.024 + Math.random() * 0.015; // Fast luminous burst
+          p.size = 12.0;
+          count++;
+          if (count > 25) break;
+        }
+      }
+    }
+
+    /* ------------------------------------------------------------------------
+       9. Animation & Render Loop (ZERO LAG, 60+ FPS)
+       ------------------------------------------------------------------------ */
+    let clock = new THREE.Clock();
+
+    function animate() {
+      requestAnimationFrame(animate);
+
+      const delta = clock.getDelta();
+      const time = clock.getElapsedTime();
+
+      // Smooth Camera Rotation via Mouse Drag & Parallax
+      currentRotationX += (targetRotationX - currentRotationX) * 0.05;
+      currentRotationY += (targetRotationY - currentRotationY) * 0.05;
+
+      const camX = Math.sin(currentRotationY) * cameraDistance;
+      const camZ = Math.cos(currentRotationY) * cameraDistance;
+      const camY = Math.sin(currentRotationX) * (cameraDistance * 0.5);
+
+      camera.position.set(camX, camY, camZ);
+      camera.lookAt(0, 0, 0);
+
+      // Animate Nodes (Breathing pulsation + decay of excitation)
+      const sizesAttr = nodePointsMesh.geometry.attributes.size;
+      for (let i = 0; i < TOTAL_NODES; i++) {
+        const col = nodeColumns[i];
+        const base = nodeBaseBrightness[i];
+        const wave = Math.sin(time * 2.0 + i * 0.15) * 0.2 + 0.8;
+
+        // Decay excitation back to baseline
+        if (nodeExcitement[i] > 1.0) {
+          nodeExcitement[i] -= delta * 1.6;
+          if (nodeExcitement[i] < 1.0) nodeExcitement[i] = 1.0;
+        }
+
+        const currentScale = base * wave * nodeExcitement[i];
+        sizesAttr.setX(i, 6.0 * currentScale);
+      }
+      sizesAttr.needsUpdate = true;
+
+      // Animate Luminous Pulses gliding along curves
+      const posAttr = pulseGeometry.attributes.position;
+      const pulseSizeAttr = pulseGeometry.attributes.size;
+
+      for (let i = 0; i < MAX_PULSES; i++) {
+        const p = pulses[i];
+        const curve = curves[p.curveIdx];
+
+        p.progress += p.speed;
+        if (p.progress >= 1.0) {
+          // Reset pulse to a new curve
+          p.progress = 0;
+          p.curveIdx = Math.floor(Math.random() * curves.length);
+          p.speed = 0.003 + Math.random() * 0.008;
+          p.size = 7.0 + Math.random() * 5.0;
+        }
+
+        const pt = evaluateCubicBezier(curve.p0, curve.p1, curve.p2, curve.p3, p.progress);
+        posAttr.setXYZ(i, pt.x, pt.y, pt.z);
+        pulseSizeAttr.setX(i, p.size);
+      }
+      posAttr.needsUpdate = true;
+      pulseSizeAttr.needsUpdate = true;
+
+      // Render
+      renderer.render(scene, camera);
+    }
+
+    /* ------------------------------------------------------------------------
+       10. UI & User Interaction Handlers
+       ------------------------------------------------------------------------ */
+    function setupInputHandlers() {
+      // Mouse Orbit & Tilt
+      window.addEventListener('mousedown', (e) => {
+        if (e.target.closest('.control-dock') || e.target.closest('.top-header') || e.target.closest('.streaming-ticker')) return;
+        isDragging = true;
+        prevMouseX = e.clientX;
+        prevMouseY = e.clientY;
+      });
+
+      window.addEventListener('mousemove', (e) => {
+        if (isDragging) {
+          const deltaX = e.clientX - prevMouseX;
+          const deltaY = e.clientY - prevMouseY;
+          prevMouseX = e.clientX;
+          prevMouseY = e.clientY;
+
+          targetRotationY -= deltaX * 0.004;
+          targetRotationX += deltaY * 0.004;
+          targetRotationX = Math.max(-Math.PI * 0.25, Math.min(Math.PI * 0.25, targetRotationX));
+        } else {
+          // Subtle mouse parallax tilt when not dragging
+          const normX = (e.clientX / width - 0.5) * 2.0;
+          const normY = (e.clientY / height - 0.5) * 2.0;
+          targetRotationY = normX * 0.12;
+          targetRotationX = -normY * 0.08;
+        }
+      });
+
+      window.addEventListener('mouseup', () => { isDragging = false; });
+
+      // Mouse Wheel Zoom
+      window.addEventListener('wheel', (e) => {
+        cameraDistance += e.deltaY * 0.5;
+        cameraDistance = Math.max(350, Math.min(1300, cameraDistance));
+      }, { passive: true });
+
+      // Double Click to Reset View
+      window.addEventListener('dblclick', () => {
+        resetCamera();
+      });
+
+      // Keyboard Shortcuts: 'H' for Clean Cinema Mode
+      window.addEventListener('keydown', (e) => {
+        if (e.key === 'h' || e.key === 'H') {
+          if (e.target.tagName !== 'INPUT') {
+            toggleCleanMode();
+          }
+        }
+      });
+
+      // Buttons
+      document.getElementById('btnToggleHud').addEventListener('click', toggleCleanMode);
+      document.getElementById('btnResetCamera').addEventListener('click', resetCamera);
+
+      document.getElementById('btnGenerate').addEventListener('click', triggerGenerate);
+      document.getElementById('btnPause').addEventListener('click', () => sendControl('pause'));
+      document.getElementById('btnResume').addEventListener('click', () => sendControl('resume'));
+      document.getElementById('btnStop').addEventListener('click', () => sendControl('stop'));
+
+      document.getElementById('promptInput').addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') triggerGenerate();
+      });
+
+      // Preset Chips
+      document.querySelectorAll('.chip-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.getElementById('promptInput').value = btn.getAttribute('data-prompt');
+          triggerGenerate();
+        });
+      });
+
+      // Copy Answer Button Handler
+      const copyBtn = document.getElementById('btnCopyAnswer');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const tickerText = liveAccumulatedText || document.getElementById('streamingText').innerText;
+          if (!tickerText || tickerText.startsWith("Ready. Click") || tickerText.startsWith("[Inference Initialized")) {
+            showToast("No generated answer to copy yet!");
+            return;
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(tickerText).then(() => {
+              copyBtn.innerHTML = '✓ COPIED!';
+              copyBtn.classList.add('copied');
+              showToast("Answer copied to clipboard!");
+              setTimeout(() => {
+                copyBtn.innerHTML = '📋 COPY ANSWER';
+                copyBtn.classList.remove('copied');
+              }, 2000);
+            }).catch(() => fallbackCopy(tickerText));
+          } else {
+            fallbackCopy(tickerText);
+          }
+        });
+      }
+
+      function fallbackCopy(text) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          if (copyBtn) {
+            copyBtn.innerHTML = '✓ COPIED!';
+            copyBtn.classList.add('copied');
+            setTimeout(() => {
+              copyBtn.innerHTML = '📋 COPY ANSWER';
+              copyBtn.classList.remove('copied');
+            }, 2000);
+          }
+          showToast("Answer copied to clipboard!");
+        } catch (err) {
+          showToast("Copy failed, please select text manually.");
+        }
+        document.body.removeChild(ta);
+      }
+    }
+
+    function triggerGenerate() {
+      const prompt = document.getElementById('promptInput').value.trim();
+      if (!prompt) return;
+
+      liveTokenCount = 0;
+      liveAccumulatedText = "";
+      document.getElementById('tokenCountVal').innerText = "0";
+      document.getElementById('streamingText').innerText = `[Inference Initialized for: "${prompt}"]\n`;
+
+      if (socket && socket.readyState === WebSocket.OPEN) {
+        const modelEl = document.getElementById('modelSelect');
+        const modelChoice = modelEl ? modelEl.value : 'coder';
+        const tokEl = document.getElementById('tokenBudgetSelect');
+        const maxTokens = tokEl ? parseInt(tokEl.value) : 2048;
+        socket.send(JSON.stringify({
+          action: "generate",
+          prompt: prompt,
+          model: modelChoice,
+          max_tokens: maxTokens,
+          temperature: 0.6,
+          top_k: 40
+        }));
+        showToast(`Forward pass initiated (${modelChoice.toUpperCase()} · ${maxTokens === 2048 ? 'UNCAPPED' : maxTokens + ' toks'})...`);
+      } else {
+        // Fallback local simulation if websocket is disconnected
+        showToast("Running local simulation mode...");
+        runLocalSimulation(prompt);
+      }
+    }
+
+    function sendControl(action) {
+      if (socket && socket.readyState === WebSocket.OPEN) {
+        socket.send(JSON.stringify({ action: action }));
+      }
+    }
+
+    function toggleCleanMode() {
+      document.body.classList.toggle('hud-hidden');
+      const isHidden = document.body.classList.contains('hud-hidden');
+      showToast(isHidden ? "Clean Cinema Mode (Press 'H' to restore)" : "Interface restored");
+    }
+
+    function resetCamera() {
+      targetRotationX = 0;
+      targetRotationY = 0;
+      cameraDistance = 780;
+      showToast("Camera reset to center");
+    }
+
+    function setLiveStatus(isLive, labelText) {
+      const orb = document.getElementById('liveOrb');
+      const text = document.getElementById('statusVal');
+      text.innerText = labelText;
+      if (isLive) {
+        orb.className = 'live-orb';
+        text.className = 'telem-val green';
+      } else {
+        orb.className = 'live-orb demo';
+        text.className = 'telem-val highlight';
+      }
+    }
+
+    function initHeatmapBars() {
+      const container = document.getElementById('layerHeatmap');
+      for (let l = 0; l < 8; l++) {
+        const wrap = document.createElement('div');
+        wrap.className = 'layer-bar-wrap';
+        wrap.innerHTML = `
+          <div class="layer-bar" title="Layer ${l+1}: GQA + SwiGLU Block" onclick="selectLayer(${l})">
+            <div class="layer-bar-fill" id="heatFill_${l}"></div>
+          </div>
+          <span class="layer-bar-tag">L${l+1}</span>
+        `;
+        container.appendChild(wrap);
+      }
+    }
+
+    function selectLayer(lIdx) {
+      selectedLayerIdx = lIdx;
+      showToast(`Selected Layer ${lIdx+1} Telemetry Focus`);
+      emitLayerPulseWave(lIdx);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.innerText = msg;
+      toast.classList.add('show');
+      clearTimeout(toast._timer);
+      toast._timer = setTimeout(() => {
+        toast.classList.remove('show');
+      }, 2400);
+    }
+
+    function onWindowResize() {
+      width = window.innerWidth;
+      height = window.innerHeight;
+      camera.aspect = width / height;
+      camera.updateProjectionMatrix();
+      renderer.setSize(width, height);
+    }
+
+    /* ------------------------------------------------------------------------
+       11. Local Offline Fallback Simulation
+       Ensures visual demo works 100% even if the server is temporarily stopped
+       ------------------------------------------------------------------------ */
+    function runLocalSimulation(prompt) {
+      let step = 0;
+      const demoTokens = [
+        "SELECT", " *", " FROM", " users", " WHERE", " tenant_id", " = :id",
+        " AND", " role", " = 'admin';", " /* Security Verified by Orbit */"
+      ];
+      setLiveStatus(false, "DEMO MODE");
+
+      const interval = setInterval(() => {
+        if (step >= demoTokens.length) {
+          clearInterval(interval);
+          showToast("Demo generation complete");
+          return;
+        }
+        const tok = demoTokens[step];
+        liveTokenCount = step + 1;
+        liveAccumulatedText += tok;
+        document.getElementById('tokenCountVal').innerText = liveTokenCount;
+        document.getElementById('tokSecVal').innerText = "38.5 tok/s";
+        document.getElementById('latencyVal').innerText = "26.0 ms";
+        document.getElementById('streamingText').innerText = liveAccumulatedText;
+
+        // Simulated layer data
+        const simLayers = [];
+        for (let l = 0; l < 8; l++) {
+          simLayers.push({
+            layer: l,
+            norm: 5.0 + l * 2.0 + Math.sin(step + l) * 3.0,
+            sampled_neurons: Array.from({length: 32}, () => (Math.random() - 0.5) * 2.0)
+          });
+        }
+        updateLayerExcitation(simLayers);
+        emitLayerPulseWave(step % 8);
+        step++;
+      }, 65);
+    }
+
+    // Start Everything
+    initScene();
+    animate();
+    connectWebSocket();
+  </script>
+</body>
+</html>

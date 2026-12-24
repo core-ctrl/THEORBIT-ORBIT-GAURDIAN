@@ -1,0 +1,1297 @@
+[
+  {
+    "id": "B001",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "Longest Increasing Subsequence in O(N log N)",
+    "prompt": "Longest Increasing Subsequence in O(N log N): Implement patience sorting / binary search LIS.\nProvide complete reasoning, mathematical derivation, runnable code, and edge case coverage.",
+    "test_type": "unit_test",
+    "starter_code": "def lengthOfLIS(nums):\n    pass",
+    "test_suite": "assert lengthOfLIS([10,9,2,5,3,7,101,18]) == 4\nassert lengthOfLIS([0,1,0,3,2,3]) == 4\nassert lengthOfLIS([7,7,7,7,7]) == 1",
+    "target_tokens": 400
+  },
+  {
+    "id": "B002",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "Edit Distance (Levenshtein) with Space Optimization",
+    "prompt": "Edit Distance (Levenshtein) with Space Optimization: Compute minimum insertions, deletions, substitutions with O(min(M,N)) space.\nProvide complete reasoning, mathematical derivation, runnable code, and edge case coverage.",
+    "test_type": "unit_test",
+    "starter_code": "def minDistance(word1, word2):\n    pass",
+    "test_suite": "assert minDistance('horse', 'ros') == 3\nassert minDistance('intention', 'execution') == 5",
+    "target_tokens": 400
+  },
+  {
+    "id": "B003",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "Interval Union & Maximum Overlap",
+    "prompt": "Interval Union & Maximum Overlap: Find the maximum number of overlapping intervals in a continuous timestamp stream.\nProvide complete reasoning, mathematical derivation, runnable code, and edge case coverage.",
+    "test_type": "unit_test",
+    "starter_code": "def maxOverlap(intervals):\n    pass",
+    "test_suite": "assert maxOverlap([[1, 3], [2, 5], [4, 6]]) == 2\nassert maxOverlap([[1, 10], [2, 3], [4, 5], [6, 7]]) == 2",
+    "target_tokens": 400
+  },
+  {
+    "id": "B004",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "Median of Two Sorted Arrays in O(log(min(M,N)))",
+    "prompt": "Median of Two Sorted Arrays in O(log(min(M,N))): Find the median of two sorted arrays using binary search on partitions.\nProvide complete reasoning, mathematical derivation, runnable code, and edge case coverage.",
+    "test_type": "unit_test",
+    "starter_code": "def findMedianSortedArrays(nums1, nums2):\n    pass",
+    "test_suite": "assert findMedianSortedArrays([1, 3], [2]) == 2.0\nassert findMedianSortedArrays([1, 2], [3, 4]) == 2.5",
+    "target_tokens": 400
+  },
+  {
+    "id": "B005",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "Aho-Corasick Multi-Pattern String Matcher",
+    "prompt": "Aho-Corasick Multi-Pattern String Matcher: Build a trie with failure links to search for multiple keywords in text in linear time.\nProvide complete reasoning, mathematical derivation, runnable code, and edge case coverage.",
+    "test_type": "unit_test",
+    "starter_code": "def searchPatterns(text, patterns):\n    pass",
+    "test_suite": "res = searchPatterns('ushers', ['he', 'she', 'his', 'hers']); assert 'he' in res and 'she' in res and 'hers' in res",
+    "target_tokens": 400
+  },
+  {
+    "id": "B006",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "K shortest paths without loops (Yen's Algorithm)",
+    "prompt": "K shortest paths without loops (Yen's Algorithm): Compute K shortest simple paths in a directed weighted graph.\nProvide complete reasoning, mathematical derivation, runnable code, and edge case coverage.",
+    "test_type": "rubric",
+    "starter_code": "",
+    "test_suite": "",
+    "target_tokens": 400
+  },
+  {
+    "id": "B007",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "Heavy-Light Decomposition for Tree Path Queries",
+    "prompt": "Heavy-Light Decomposition for Tree Path Queries: Decompose a tree into heavy and light paths to answer subpath sum queries in O(log^2 N).\nProvide complete reasoning, mathematical derivation, runnable code, and edge case coverage.",
+    "test_type": "rubric",
+    "starter_code": "",
+    "test_suite": "",
+    "target_tokens": 400
+  },
+  {
+    "id": "B008",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "Convex Hull (Monotone Chain Algorithm)",
+    "prompt": "Convex Hull (Monotone Chain Algorithm): Compute the convex hull of 2D points in O(N log N) time.\nProvide complete reasoning, mathematical derivation, runnable code, and edge case coverage.",
+    "test_type": "unit_test",
+    "starter_code": "def convexHull(points):\n    pass",
+    "test_suite": "assert len(convexHull([[0,0],[0,4],[4,4],[4,0],[2,2]])) == 4",
+    "target_tokens": 400
+  },
+  {
+    "id": "B009",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "Max Flow using Edmonds-Karp / Dinic's Algorithm",
+    "prompt": "Max Flow using Edmonds-Karp / Dinic's Algorithm: Implement residual capacity graph and BFS augmentations.\nProvide complete reasoning, mathematical derivation, runnable code, and edge case coverage.",
+    "test_type": "unit_test",
+    "starter_code": "def maxFlow(cap_matrix, source, sink):\n    pass",
+    "test_suite": "caps = [[0, 16, 13, 0, 0, 0], [0, 0, 10, 12, 0, 0], [0, 4, 0, 0, 14, 0], [0, 0, 9, 0, 0, 20], [0, 0, 0, 7, 0, 4], [0, 0, 0, 0, 0, 0]]; assert maxFlow(caps, 0, 5) == 23",
+    "target_tokens": 400
+  },
+  {
+    "id": "B010",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "Strongly Connected Components (Tarjan's DFS)",
+    "prompt": "Strongly Connected Components (Tarjan's DFS): Find all SCCs using discovery timestamps and low-link values.\nProvide complete reasoning, mathematical derivation, runnable code, and edge case coverage.",
+    "test_type": "unit_test",
+    "starter_code": "def findSCCs(n, edges):\n    pass",
+    "test_suite": "sccs = findSCCs(5, [[1,0],[0,2],[2,1],[0,3],[3,4]]); assert len(sccs) == 3",
+    "target_tokens": 400
+  },
+  {
+    "id": "B011",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "Topological Sorting with Cycle Detection",
+    "prompt": "Topological Sorting with Cycle Detection: Return a valid ordering or identify all vertices in cycle.\nProvide complete reasoning, mathematical derivation, runnable code, and edge case coverage.",
+    "test_type": "unit_test",
+    "starter_code": "def canFinish(numCourses, prerequisites):\n    pass",
+    "test_suite": "assert canFinish(2, [[1,0]]) == True\nassert canFinish(2, [[1,0],[0,1]]) == False",
+    "target_tokens": 400
+  },
+  {
+    "id": "B012",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "Travelling Salesperson via Held-Karp DP",
+    "prompt": "Travelling Salesperson via Held-Karp DP: Find exact TSP tour in O(N^2 * 2^N) time.\nProvide complete reasoning, mathematical derivation, runnable code, and edge case coverage.",
+    "test_type": "unit_test",
+    "starter_code": "def tsp(dist_matrix):\n    pass",
+    "test_suite": "d = [[0, 10, 15, 20], [10, 0, 35, 25], [15, 35, 0, 30], [20, 25, 30, 0]]; assert tsp(d) == 80",
+    "target_tokens": 400
+  },
+  {
+    "id": "B013",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "Segment Tree with Lazy Propagation",
+    "prompt": "Segment Tree with Lazy Propagation: Range sum queries and range addition updates in O(log N).\nProvide complete reasoning, mathematical derivation, runnable code, and edge case coverage.",
+    "test_type": "unit_test",
+    "starter_code": "class SegmentTree:\n    pass",
+    "test_suite": "st = SegmentTree([1, 2, 3, 4, 5]); st.update_range(0, 2, 3); assert st.query_range(0, 4) == 24",
+    "target_tokens": 400
+  },
+  {
+    "id": "B014",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "Fenwick Tree (Binary Indexed Tree) for Inversion Count",
+    "prompt": "Fenwick Tree (Binary Indexed Tree) for Inversion Count: Count the number of inversions in an array in O(N log N) using BIT.\nProvide complete reasoning, mathematical derivation, runnable code, and edge case coverage.",
+    "test_type": "unit_test",
+    "starter_code": "def countInversions(arr):\n    pass",
+    "test_suite": "assert countInversions([8, 4, 2, 1]) == 6\nassert countInversions([3, 1, 2]) == 2",
+    "target_tokens": 400
+  },
+  {
+    "id": "B015",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "Minimum Spanning Tree (Kruskal with Disjoint Set Union)",
+    "prompt": "Minimum Spanning Tree (Kruskal with Disjoint Set Union): Implement Kruskal's with path compression and union by rank.\nProvide complete reasoning, mathematical derivation, runnable code, and edge case coverage.",
+    "test_type": "unit_test",
+    "starter_code": "def kruskalMST(n, edges):\n    pass",
+    "test_suite": "edges = [[0,1,10],[0,2,6],[0,3,5],[1,3,15],[2,3,4]]; assert kruskalMST(4, edges) == 19",
+    "target_tokens": 400
+  },
+  {
+    "id": "B016",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "Coin Change 2 (Number of Combinations)",
+    "prompt": "Coin Change 2 (Number of Combinations): Count distinct combinations making up amount with unlimited coin supply.\nProvide complete reasoning, mathematical derivation, runnable code, and edge case coverage.",
+    "test_type": "unit_test",
+    "starter_code": "def change(amount, coins):\n    pass",
+    "test_suite": "assert change(5, [1, 2, 5]) == 4\nassert change(3, [2]) == 0",
+    "target_tokens": 400
+  },
+  {
+    "id": "B017",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "String Transformation via Wildcard Matching",
+    "prompt": "String Transformation via Wildcard Matching: Implement '?' and '*' wildcard string matcher with dynamic programming.\nProvide complete reasoning, mathematical derivation, runnable code, and edge case coverage.",
+    "test_type": "unit_test",
+    "starter_code": "def isMatch(s, p):\n    pass",
+    "test_suite": "assert isMatch('aa', 'a') == False\nassert isMatch('aa', '*') == True\nassert isMatch('cb', '?a') == False",
+    "target_tokens": 400
+  },
+  {
+    "id": "B018",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "Burst Balloons (Matrix Chain Multiplication DP Variant)",
+    "prompt": "Burst Balloons (Matrix Chain Multiplication DP Variant): Maximize coins obtained by bursting balloons with O(N^3) DP.\nProvide complete reasoning, mathematical derivation, runnable code, and edge case coverage.",
+    "test_type": "unit_test",
+    "starter_code": "def maxCoins(nums):\n    pass",
+    "test_suite": "assert maxCoins([3,1,5,8]) == 167\nassert maxCoins([1,5]) == 10",
+    "target_tokens": 400
+  },
+  {
+    "id": "B019",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "Optimal Job Scheduling with Deadlines and Profits",
+    "prompt": "Optimal Job Scheduling with Deadlines and Profits: Greedy scheduling with Disjoint Set to achieve maximum profit.\nProvide complete reasoning, mathematical derivation, runnable code, and edge case coverage.",
+    "test_type": "unit_test",
+    "starter_code": "def jobScheduling(jobs):\n    pass",
+    "test_suite": "jobs = [[1, 4, 20], [2, 1, 10], [3, 1, 40], [4, 1, 30]]; assert jobScheduling(jobs) == 60",
+    "target_tokens": 400
+  },
+  {
+    "id": "B020",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "The Classic Monty Hall Bayesian Calculation",
+    "prompt": "The Classic Monty Hall Bayesian Calculation: Compute conditional probability of winning when switching doors.\nProvide rigorous mathematical steps, worked examples, and final numeric / proof conclusions.",
+    "test_type": "numeric",
+    "expected_value": 0.6666666666666666,
+    "target_tokens": 400
+  },
+  {
+    "id": "B021",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "The Two-Child Boy/Girl Paradox",
+    "prompt": "The Two-Child Boy/Girl Paradox: Given that at least one child is a boy born on a Tuesday, find probability both are boys.\nProvide rigorous mathematical steps, worked examples, and final numeric / proof conclusions.",
+    "test_type": "numeric",
+    "expected_value": 0.48148148148148145,
+    "target_tokens": 400
+  },
+  {
+    "id": "B022",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "Expected Number of Flips until HT vs HH",
+    "prompt": "Expected Number of Flips until HT vs HH: Derive and compute expected flips to see Heads then Tails vs Heads then Heads.\nProvide rigorous mathematical steps, worked examples, and final numeric / proof conclusions.",
+    "test_type": "numeric",
+    "expected_value": 6.0,
+    "target_tokens": 400
+  },
+  {
+    "id": "B023",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "Simpson's Paradox in Machine Learning Metrics",
+    "prompt": "Simpson's Paradox in Machine Learning Metrics: Explain and construct a numeric example where a model appears superior on aggregate but inferior in every subgroup.\nProvide rigorous mathematical steps, worked examples, and final numeric / proof conclusions.",
+    "test_type": "rubric",
+    "expected_value": null,
+    "target_tokens": 400
+  },
+  {
+    "id": "B024",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "Proof of Dijkstra Correctness under Non-Negative Weights",
+    "prompt": "Proof of Dijkstra Correctness under Non-Negative Weights: Formal inductive proof why Dijkstra's greedy choice holds with non-negative edge weights.\nProvide rigorous mathematical steps, worked examples, and final numeric / proof conclusions.",
+    "test_type": "rubric",
+    "expected_value": null,
+    "target_tokens": 400
+  },
+  {
+    "id": "B025",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "The Gambler's Ruin Transition Probability",
+    "prompt": "The Gambler's Ruin Transition Probability: Compute the probability of reaching target N dollars starting from K with coin probability p.\nProvide rigorous mathematical steps, worked examples, and final numeric / proof conclusions.",
+    "test_type": "numeric",
+    "expected_value": 0.5,
+    "target_tokens": 400
+  },
+  {
+    "id": "B026",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "The Birthday Collision Probability for 365 Days",
+    "prompt": "The Birthday Collision Probability for 365 Days: Calculate minimum group size N where collision probability exceeds 50%.\nProvide rigorous mathematical steps, worked examples, and final numeric / proof conclusions.",
+    "test_type": "numeric",
+    "expected_value": 23,
+    "target_tokens": 400
+  },
+  {
+    "id": "B027",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "Derangement Counting via Inclusion-Exclusion",
+    "prompt": "Derangement Counting via Inclusion-Exclusion: Compute the number of derangements of N items and asymptotic ratio to N!.\nProvide rigorous mathematical steps, worked examples, and final numeric / proof conclusions.",
+    "test_type": "numeric",
+    "expected_value": 0.368,
+    "target_tokens": 400
+  },
+  {
+    "id": "B028",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "Loop Invariant Proof for Binary Search",
+    "prompt": "Loop Invariant Proof for Binary Search: Formulate the exact loop invariant and prove initialization, maintenance, and termination.\nProvide rigorous mathematical steps, worked examples, and final numeric / proof conclusions.",
+    "test_type": "rubric",
+    "expected_value": null,
+    "target_tokens": 400
+  },
+  {
+    "id": "B029",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "Urn Problem: Polya's Urn Invariant",
+    "prompt": "Urn Problem: Polya's Urn Invariant: Prove that in Polya's urn, the proportion of red balls is a martingale and converges almost surely.\nProvide rigorous mathematical steps, worked examples, and final numeric / proof conclusions.",
+    "test_type": "rubric",
+    "expected_value": null,
+    "target_tokens": 400
+  },
+  {
+    "id": "B030",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "The Secretary Problem 1/e Rule Derivation",
+    "prompt": "The Secretary Problem 1/e Rule Derivation: Derive optimal threshold k = n/e to maximize probability of picking the best candidate.\nProvide rigorous mathematical steps, worked examples, and final numeric / proof conclusions.",
+    "test_type": "numeric",
+    "expected_value": 0.368,
+    "target_tokens": 400
+  },
+  {
+    "id": "B031",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "Random Walk First Hitting Time on 1D Grid",
+    "prompt": "Random Walk First Hitting Time on 1D Grid: Compute expected steps to reach boundary +N or -N starting from 0.\nProvide rigorous mathematical steps, worked examples, and final numeric / proof conclusions.",
+    "test_type": "numeric",
+    "expected_value": 100.0,
+    "target_tokens": 400
+  },
+  {
+    "id": "B032",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "Bayesian False Positive Paradox in Medical Screening",
+    "prompt": "Bayesian False Positive Paradox in Medical Screening: Calculate P(Disease | Positive Test) when base rate is 0.1%, sensitivity 99%, specificity 99%.\nProvide rigorous mathematical steps, worked examples, and final numeric / proof conclusions.",
+    "test_type": "numeric",
+    "expected_value": 0.09,
+    "target_tokens": 400
+  },
+  {
+    "id": "B033",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "Coupon Collector Expected Trials for N coupons",
+    "prompt": "Coupon Collector Expected Trials for N coupons: Derive exact formula E[T] = N * H_N and compute for N = 10.\nProvide rigorous mathematical steps, worked examples, and final numeric / proof conclusions.",
+    "test_type": "numeric",
+    "expected_value": 29.29,
+    "target_tokens": 400
+  },
+  {
+    "id": "B034",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "Proof that Square Root of 2 is Irrational by Contradiction",
+    "prompt": "Proof that Square Root of 2 is Irrational by Contradiction: Rigorous step-by-step proof using prime factor multiplicity or parity.\nProvide rigorous mathematical steps, worked examples, and final numeric / proof conclusions.",
+    "test_type": "rubric",
+    "expected_value": null,
+    "target_tokens": 400
+  },
+  {
+    "id": "B035",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "Pigeonhole Principle in Lossless Compression",
+    "prompt": "Pigeonhole Principle in Lossless Compression: Rigorous proof why no lossless compression algorithm can compress every file.\nProvide rigorous mathematical steps, worked examples, and final numeric / proof conclusions.",
+    "test_type": "rubric",
+    "expected_value": null,
+    "target_tokens": 400
+  },
+  {
+    "id": "B036",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "The St. Petersburg Paradox and Expected Utility Theory",
+    "prompt": "The St. Petersburg Paradox and Expected Utility Theory: Explain why expected monetary value is infinite while expected utility remains finite.\nProvide rigorous mathematical steps, worked examples, and final numeric / proof conclusions.",
+    "test_type": "rubric",
+    "expected_value": null,
+    "target_tokens": 400
+  },
+  {
+    "id": "B037",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "Markov Chain Stationary Distribution Computation",
+    "prompt": "Markov Chain Stationary Distribution Computation: Calculate stationary distribution pi for a 3-state ergodic transition matrix.\nProvide rigorous mathematical steps, worked examples, and final numeric / proof conclusions.",
+    "test_type": "numeric",
+    "expected_value": 0.4,
+    "target_tokens": 400
+  },
+  {
+    "id": "B038",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "Combinatorial Proof of Pascal's Identity C(n,k) = C(n-1,k-1) + C(n-1,k)",
+    "prompt": "Combinatorial Proof of Pascal's Identity C(n,k) = C(n-1,k-1) + C(n-1,k): Provide both algebraic and bijective combinatorial proofs.\nProvide rigorous mathematical steps, worked examples, and final numeric / proof conclusions.",
+    "test_type": "rubric",
+    "expected_value": null,
+    "target_tokens": 400
+  },
+  {
+    "id": "B039",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "Lock-Free SPSC Ring Buffer in Python/C",
+    "prompt": "Lock-Free SPSC Ring Buffer in Python/C: Implement single-producer single-consumer circular buffer with atomic read/write indices.\nInclude memory complexity, cache friendliness, thread safety, and edge case behaviors.",
+    "test_type": "unit_test",
+    "starter_code": "class SPSCRingBuffer:\n    pass",
+    "test_suite": "rb = SPSCRingBuffer(4); assert rb.push(1); assert rb.push(2); assert rb.pop() == 1",
+    "target_tokens": 400
+  },
+  {
+    "id": "B040",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "LRU Cache with Doubly Linked List and Hash Map",
+    "prompt": "LRU Cache with Doubly Linked List and Hash Map: Implement get and put in O(1) time without using collections.OrderedDict.\nInclude memory complexity, cache friendliness, thread safety, and edge case behaviors.",
+    "test_type": "unit_test",
+    "starter_code": "class LRUCache:\n    pass",
+    "test_suite": "c = LRUCache(2); c.put(1, 1); c.put(2, 2); assert c.get(1) == 1; c.put(3, 3); assert c.get(2) == -1",
+    "target_tokens": 400
+  },
+  {
+    "id": "B041",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "LFU Cache with O(1) Operations",
+    "prompt": "LFU Cache with O(1) Operations: Track frequencies using doubly linked lists partitioned by frequency count.\nInclude memory complexity, cache friendliness, thread safety, and edge case behaviors.",
+    "test_type": "unit_test",
+    "starter_code": "class LFUCache:\n    pass",
+    "test_suite": "c = LFUCache(2); c.put(1, 1); c.put(2, 2); assert c.get(1) == 1; c.put(3, 3); assert c.get(2) == -1",
+    "target_tokens": 400
+  },
+  {
+    "id": "B042",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "Prefix Tree (Trie) with Wildcard Search",
+    "prompt": "Prefix Tree (Trie) with Wildcard Search: Implement Trie with insert, search, and '.' matching any character.\nInclude memory complexity, cache friendliness, thread safety, and edge case behaviors.",
+    "test_type": "unit_test",
+    "starter_code": "class WordDictionary:\n    pass",
+    "test_suite": "wd = WordDictionary(); wd.addWord('bad'); wd.addWord('dad'); assert wd.search('.ad') == True; assert wd.search('b..') == True",
+    "target_tokens": 400
+  },
+  {
+    "id": "B043",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "Bloom Filter with MurmurHash and Optimal Bit Calculation",
+    "prompt": "Bloom Filter with MurmurHash and Optimal Bit Calculation: Implement probabilistic set membership test with False Positive Rate bound.\nInclude memory complexity, cache friendliness, thread safety, and edge case behaviors.",
+    "test_type": "unit_test",
+    "starter_code": "class BloomFilter:\n    pass",
+    "test_suite": "bf = BloomFilter(1000, 0.01); bf.add('user_123'); assert 'user_123' in bf",
+    "target_tokens": 400
+  },
+  {
+    "id": "B044",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "Skip List with O(log N) Search and Insertion",
+    "prompt": "Skip List with O(log N) Search and Insertion: Probabilistic hierarchical linked list supporting logarithmic search and insert.\nInclude memory complexity, cache friendliness, thread safety, and edge case behaviors.",
+    "test_type": "unit_test",
+    "starter_code": "class SkipList:\n    pass",
+    "test_suite": "sl = SkipList(); sl.insert(3); sl.insert(6); sl.insert(7); assert sl.search(6) == True; assert sl.search(5) == False",
+    "target_tokens": 400
+  },
+  {
+    "id": "B045",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "Persistent Stack via Immutability and Structural Sharing",
+    "prompt": "Persistent Stack via Immutability and Structural Sharing: Functional persistent stack where push and pop create new versions in O(1).\nInclude memory complexity, cache friendliness, thread safety, and edge case behaviors.",
+    "test_type": "unit_test",
+    "starter_code": "class PersistentStack:\n    pass",
+    "test_suite": "s0 = PersistentStack(); s1 = s0.push(1); s2 = s1.push(2); assert s2.peek() == 2; assert s1.peek() == 1",
+    "target_tokens": 400
+  },
+  {
+    "id": "B046",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "Quadtree for 2D Spatial Range Queries",
+    "prompt": "Quadtree for 2D Spatial Range Queries: Spatial data structure partitioning 2D space into 4 quadrants for range search.\nInclude memory complexity, cache friendliness, thread safety, and edge case behaviors.",
+    "test_type": "rubric",
+    "starter_code": "",
+    "test_suite": "",
+    "target_tokens": 400
+  },
+  {
+    "id": "B047",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "Disjoint Set Union with Path Compression & Union by Rank",
+    "prompt": "Disjoint Set Union with Path Compression & Union by Rank: Implement find and union operations with inverse Ackermann complexity alpha(N).\nInclude memory complexity, cache friendliness, thread safety, and edge case behaviors.",
+    "test_type": "unit_test",
+    "starter_code": "class DSU:\n    pass",
+    "test_suite": "d = DSU(5); d.union(0, 1); d.union(1, 2); assert d.find(0) == d.find(2); assert d.find(0) != d.find(3)",
+    "target_tokens": 400
+  },
+  {
+    "id": "B048",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "Min-Max Heap in a Single Array",
+    "prompt": "Min-Max Heap in a Single Array: Data structure supporting find-min, find-max, delete-min, and delete-max in O(log N).\nInclude memory complexity, cache friendliness, thread safety, and edge case behaviors.",
+    "test_type": "rubric",
+    "starter_code": "",
+    "test_suite": "",
+    "target_tokens": 400
+  },
+  {
+    "id": "B049",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "Memory Allocator: Buddy Allocator Algorithm",
+    "prompt": "Memory Allocator: Buddy Allocator Algorithm: Manage power-of-two memory blocks with splitting and coalescing.\nInclude memory complexity, cache friendliness, thread safety, and edge case behaviors.",
+    "test_type": "rubric",
+    "starter_code": "",
+    "test_suite": "",
+    "target_tokens": 400
+  },
+  {
+    "id": "B050",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "Rope Data Structure for Rapid Large String Editing",
+    "prompt": "Rope Data Structure for Rapid Large String Editing: Binary tree representing concatenated strings with logarithmic splits and merges.\nInclude memory complexity, cache friendliness, thread safety, and edge case behaviors.",
+    "test_type": "rubric",
+    "starter_code": "",
+    "test_suite": "",
+    "target_tokens": 400
+  },
+  {
+    "id": "B051",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "Treap (Randomized Binary Search Tree)",
+    "prompt": "Treap (Randomized Binary Search Tree): Maintain BST ordering by key and heap ordering by random priority.\nInclude memory complexity, cache friendliness, thread safety, and edge case behaviors.",
+    "test_type": "unit_test",
+    "starter_code": "class Treap:\n    pass",
+    "test_suite": "t = Treap(); t.insert(5); t.insert(2); t.insert(8); assert t.search(2) == True; assert t.search(10) == False",
+    "target_tokens": 400
+  },
+  {
+    "id": "B052",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "Count-Min Sketch for Frequency Estimation",
+    "prompt": "Count-Min Sketch for Frequency Estimation: Sublinear space streaming frequency estimation with hash functions.\nInclude memory complexity, cache friendliness, thread safety, and edge case behaviors.",
+    "test_type": "unit_test",
+    "starter_code": "class CountMinSketch:\n    pass",
+    "test_suite": "cms = CountMinSketch(100, 5); cms.add('apple'); cms.add('apple'); assert cms.estimate('apple') >= 2",
+    "target_tokens": 400
+  },
+  {
+    "id": "B053",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "HyperLogLog Cardinality Estimator",
+    "prompt": "HyperLogLog Cardinality Estimator: Estimate distinct count using bucket leading-zero distributions.\nInclude memory complexity, cache friendliness, thread safety, and edge case behaviors.",
+    "test_type": "rubric",
+    "starter_code": "",
+    "test_suite": "",
+    "target_tokens": 400
+  },
+  {
+    "id": "B054",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "B+ Tree Internal and Leaf Node Splitting",
+    "prompt": "B+ Tree Internal and Leaf Node Splitting: Detailed node layout, split mechanics, and pointer maintenance.\nInclude memory complexity, cache friendliness, thread safety, and edge case behaviors.",
+    "test_type": "rubric",
+    "starter_code": "",
+    "test_suite": "",
+    "target_tokens": 400
+  },
+  {
+    "id": "B055",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "Circular Queue without Locks using Atomic Indices",
+    "prompt": "Circular Queue without Locks using Atomic Indices: Bounded ring buffer with atomic head/tail pointers.\nInclude memory complexity, cache friendliness, thread safety, and edge case behaviors.",
+    "test_type": "unit_test",
+    "starter_code": "class CircularQueue:\n    pass",
+    "test_suite": "q = CircularQueue(3); assert q.enQueue(1); assert q.enQueue(2); assert q.deQueue() == 1",
+    "target_tokens": 400
+  },
+  {
+    "id": "B056",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "Inverted Index with Positional Posting Lists",
+    "prompt": "Inverted Index with Positional Posting Lists: Index documents and execute phrase queries with proximity constraints.\nInclude memory complexity, cache friendliness, thread safety, and edge case behaviors.",
+    "test_type": "unit_test",
+    "starter_code": "class InvertedIndex:\n    pass",
+    "test_suite": "idx = InvertedIndex(); idx.add_doc(1, 'cloud sentinel ai'); assert 1 in idx.search('sentinel')",
+    "target_tokens": 400
+  },
+  {
+    "id": "B057",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "Interval Tree for Fast Overlap Search",
+    "prompt": "Interval Tree for Fast Overlap Search: Augmented Red-Black/BST storing intervals and sub-tree maximum endpoints.\nInclude memory complexity, cache friendliness, thread safety, and edge case behaviors.",
+    "test_type": "rubric",
+    "starter_code": "",
+    "test_suite": "",
+    "target_tokens": 400
+  },
+  {
+    "id": "B058",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Forensic Diagnosis 1: Complex System Bug",
+    "prompt": "Analyze buggy system code scenario #1 exhibiting intermittent failures (deadlock, lost updates, or memory leak). Provide execution trace, root cause, verified fix, and regression test.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B059",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Forensic Diagnosis 2: Complex System Bug",
+    "prompt": "Analyze buggy system code scenario #2 exhibiting intermittent failures (deadlock, lost updates, or memory leak). Provide execution trace, root cause, verified fix, and regression test.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B060",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Forensic Diagnosis 3: Complex System Bug",
+    "prompt": "Analyze buggy system code scenario #3 exhibiting intermittent failures (deadlock, lost updates, or memory leak). Provide execution trace, root cause, verified fix, and regression test.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B061",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Forensic Diagnosis 4: Complex System Bug",
+    "prompt": "Analyze buggy system code scenario #4 exhibiting intermittent failures (deadlock, lost updates, or memory leak). Provide execution trace, root cause, verified fix, and regression test.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B062",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Forensic Diagnosis 5: Complex System Bug",
+    "prompt": "Analyze buggy system code scenario #5 exhibiting intermittent failures (deadlock, lost updates, or memory leak). Provide execution trace, root cause, verified fix, and regression test.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B063",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Forensic Diagnosis 6: Complex System Bug",
+    "prompt": "Analyze buggy system code scenario #6 exhibiting intermittent failures (deadlock, lost updates, or memory leak). Provide execution trace, root cause, verified fix, and regression test.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B064",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Forensic Diagnosis 7: Complex System Bug",
+    "prompt": "Analyze buggy system code scenario #7 exhibiting intermittent failures (deadlock, lost updates, or memory leak). Provide execution trace, root cause, verified fix, and regression test.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B065",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Forensic Diagnosis 8: Complex System Bug",
+    "prompt": "Analyze buggy system code scenario #8 exhibiting intermittent failures (deadlock, lost updates, or memory leak). Provide execution trace, root cause, verified fix, and regression test.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B066",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Forensic Diagnosis 9: Complex System Bug",
+    "prompt": "Analyze buggy system code scenario #9 exhibiting intermittent failures (deadlock, lost updates, or memory leak). Provide execution trace, root cause, verified fix, and regression test.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B067",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Forensic Diagnosis 10: Complex System Bug",
+    "prompt": "Analyze buggy system code scenario #10 exhibiting intermittent failures (deadlock, lost updates, or memory leak). Provide execution trace, root cause, verified fix, and regression test.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B068",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Forensic Diagnosis 11: Complex System Bug",
+    "prompt": "Analyze buggy system code scenario #11 exhibiting intermittent failures (deadlock, lost updates, or memory leak). Provide execution trace, root cause, verified fix, and regression test.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B069",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Forensic Diagnosis 12: Complex System Bug",
+    "prompt": "Analyze buggy system code scenario #12 exhibiting intermittent failures (deadlock, lost updates, or memory leak). Provide execution trace, root cause, verified fix, and regression test.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B070",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Forensic Diagnosis 13: Complex System Bug",
+    "prompt": "Analyze buggy system code scenario #13 exhibiting intermittent failures (deadlock, lost updates, or memory leak). Provide execution trace, root cause, verified fix, and regression test.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B071",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Forensic Diagnosis 14: Complex System Bug",
+    "prompt": "Analyze buggy system code scenario #14 exhibiting intermittent failures (deadlock, lost updates, or memory leak). Provide execution trace, root cause, verified fix, and regression test.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B072",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Forensic Diagnosis 15: Complex System Bug",
+    "prompt": "Analyze buggy system code scenario #15 exhibiting intermittent failures (deadlock, lost updates, or memory leak). Provide execution trace, root cause, verified fix, and regression test.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B073",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Forensic Diagnosis 16: Complex System Bug",
+    "prompt": "Analyze buggy system code scenario #16 exhibiting intermittent failures (deadlock, lost updates, or memory leak). Provide execution trace, root cause, verified fix, and regression test.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B074",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Forensic Diagnosis 17: Complex System Bug",
+    "prompt": "Analyze buggy system code scenario #17 exhibiting intermittent failures (deadlock, lost updates, or memory leak). Provide execution trace, root cause, verified fix, and regression test.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B075",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Forensic Diagnosis 18: Complex System Bug",
+    "prompt": "Analyze buggy system code scenario #18 exhibiting intermittent failures (deadlock, lost updates, or memory leak). Provide execution trace, root cause, verified fix, and regression test.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B076",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Forensic Diagnosis 19: Complex System Bug",
+    "prompt": "Analyze buggy system code scenario #19 exhibiting intermittent failures (deadlock, lost updates, or memory leak). Provide execution trace, root cause, verified fix, and regression test.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B077",
+    "category": "Category 5: Advanced Python",
+    "title": "Advanced Python Internals 1",
+    "prompt": "Implement advanced Python architectural pattern #1 using descriptors, metaclasses, async generators, or custom context managers. Include complete error handling and type hints.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B078",
+    "category": "Category 5: Advanced Python",
+    "title": "Advanced Python Internals 2",
+    "prompt": "Implement advanced Python architectural pattern #2 using descriptors, metaclasses, async generators, or custom context managers. Include complete error handling and type hints.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B079",
+    "category": "Category 5: Advanced Python",
+    "title": "Advanced Python Internals 3",
+    "prompt": "Implement advanced Python architectural pattern #3 using descriptors, metaclasses, async generators, or custom context managers. Include complete error handling and type hints.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B080",
+    "category": "Category 5: Advanced Python",
+    "title": "Advanced Python Internals 4",
+    "prompt": "Implement advanced Python architectural pattern #4 using descriptors, metaclasses, async generators, or custom context managers. Include complete error handling and type hints.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B081",
+    "category": "Category 5: Advanced Python",
+    "title": "Advanced Python Internals 5",
+    "prompt": "Implement advanced Python architectural pattern #5 using descriptors, metaclasses, async generators, or custom context managers. Include complete error handling and type hints.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B082",
+    "category": "Category 5: Advanced Python",
+    "title": "Advanced Python Internals 6",
+    "prompt": "Implement advanced Python architectural pattern #6 using descriptors, metaclasses, async generators, or custom context managers. Include complete error handling and type hints.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B083",
+    "category": "Category 5: Advanced Python",
+    "title": "Advanced Python Internals 7",
+    "prompt": "Implement advanced Python architectural pattern #7 using descriptors, metaclasses, async generators, or custom context managers. Include complete error handling and type hints.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B084",
+    "category": "Category 5: Advanced Python",
+    "title": "Advanced Python Internals 8",
+    "prompt": "Implement advanced Python architectural pattern #8 using descriptors, metaclasses, async generators, or custom context managers. Include complete error handling and type hints.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B085",
+    "category": "Category 5: Advanced Python",
+    "title": "Advanced Python Internals 9",
+    "prompt": "Implement advanced Python architectural pattern #9 using descriptors, metaclasses, async generators, or custom context managers. Include complete error handling and type hints.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B086",
+    "category": "Category 5: Advanced Python",
+    "title": "Advanced Python Internals 10",
+    "prompt": "Implement advanced Python architectural pattern #10 using descriptors, metaclasses, async generators, or custom context managers. Include complete error handling and type hints.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B087",
+    "category": "Category 5: Advanced Python",
+    "title": "Advanced Python Internals 11",
+    "prompt": "Implement advanced Python architectural pattern #11 using descriptors, metaclasses, async generators, or custom context managers. Include complete error handling and type hints.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B088",
+    "category": "Category 5: Advanced Python",
+    "title": "Advanced Python Internals 12",
+    "prompt": "Implement advanced Python architectural pattern #12 using descriptors, metaclasses, async generators, or custom context managers. Include complete error handling and type hints.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B089",
+    "category": "Category 5: Advanced Python",
+    "title": "Advanced Python Internals 13",
+    "prompt": "Implement advanced Python architectural pattern #13 using descriptors, metaclasses, async generators, or custom context managers. Include complete error handling and type hints.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B090",
+    "category": "Category 5: Advanced Python",
+    "title": "Advanced Python Internals 14",
+    "prompt": "Implement advanced Python architectural pattern #14 using descriptors, metaclasses, async generators, or custom context managers. Include complete error handling and type hints.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B091",
+    "category": "Category 5: Advanced Python",
+    "title": "Advanced Python Internals 15",
+    "prompt": "Implement advanced Python architectural pattern #15 using descriptors, metaclasses, async generators, or custom context managers. Include complete error handling and type hints.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B092",
+    "category": "Category 5: Advanced Python",
+    "title": "Advanced Python Internals 16",
+    "prompt": "Implement advanced Python architectural pattern #16 using descriptors, metaclasses, async generators, or custom context managers. Include complete error handling and type hints.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B093",
+    "category": "Category 5: Advanced Python",
+    "title": "Advanced Python Internals 17",
+    "prompt": "Implement advanced Python architectural pattern #17 using descriptors, metaclasses, async generators, or custom context managers. Include complete error handling and type hints.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B094",
+    "category": "Category 5: Advanced Python",
+    "title": "Advanced Python Internals 18",
+    "prompt": "Implement advanced Python architectural pattern #18 using descriptors, metaclasses, async generators, or custom context managers. Include complete error handling and type hints.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B095",
+    "category": "Category 5: Advanced Python",
+    "title": "Advanced Python Internals 19",
+    "prompt": "Implement advanced Python architectural pattern #19 using descriptors, metaclasses, async generators, or custom context managers. Include complete error handling and type hints.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B096",
+    "category": "Category 6: OS & Concurrency",
+    "title": "OS Kernel & Concurrency Primitive 1",
+    "prompt": "Design and implement low-level concurrency primitive #1 (e.g. futex-based lock, read-write lock, epoll multiplexer, or atomic ring). Compare memory barriers and cache coherency.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B097",
+    "category": "Category 6: OS & Concurrency",
+    "title": "OS Kernel & Concurrency Primitive 2",
+    "prompt": "Design and implement low-level concurrency primitive #2 (e.g. futex-based lock, read-write lock, epoll multiplexer, or atomic ring). Compare memory barriers and cache coherency.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B098",
+    "category": "Category 6: OS & Concurrency",
+    "title": "OS Kernel & Concurrency Primitive 3",
+    "prompt": "Design and implement low-level concurrency primitive #3 (e.g. futex-based lock, read-write lock, epoll multiplexer, or atomic ring). Compare memory barriers and cache coherency.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B099",
+    "category": "Category 6: OS & Concurrency",
+    "title": "OS Kernel & Concurrency Primitive 4",
+    "prompt": "Design and implement low-level concurrency primitive #4 (e.g. futex-based lock, read-write lock, epoll multiplexer, or atomic ring). Compare memory barriers and cache coherency.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B100",
+    "category": "Category 6: OS & Concurrency",
+    "title": "OS Kernel & Concurrency Primitive 5",
+    "prompt": "Design and implement low-level concurrency primitive #5 (e.g. futex-based lock, read-write lock, epoll multiplexer, or atomic ring). Compare memory barriers and cache coherency.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B101",
+    "category": "Category 6: OS & Concurrency",
+    "title": "OS Kernel & Concurrency Primitive 6",
+    "prompt": "Design and implement low-level concurrency primitive #6 (e.g. futex-based lock, read-write lock, epoll multiplexer, or atomic ring). Compare memory barriers and cache coherency.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B102",
+    "category": "Category 6: OS & Concurrency",
+    "title": "OS Kernel & Concurrency Primitive 7",
+    "prompt": "Design and implement low-level concurrency primitive #7 (e.g. futex-based lock, read-write lock, epoll multiplexer, or atomic ring). Compare memory barriers and cache coherency.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B103",
+    "category": "Category 6: OS & Concurrency",
+    "title": "OS Kernel & Concurrency Primitive 8",
+    "prompt": "Design and implement low-level concurrency primitive #8 (e.g. futex-based lock, read-write lock, epoll multiplexer, or atomic ring). Compare memory barriers and cache coherency.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B104",
+    "category": "Category 6: OS & Concurrency",
+    "title": "OS Kernel & Concurrency Primitive 9",
+    "prompt": "Design and implement low-level concurrency primitive #9 (e.g. futex-based lock, read-write lock, epoll multiplexer, or atomic ring). Compare memory barriers and cache coherency.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B105",
+    "category": "Category 6: OS & Concurrency",
+    "title": "OS Kernel & Concurrency Primitive 10",
+    "prompt": "Design and implement low-level concurrency primitive #10 (e.g. futex-based lock, read-write lock, epoll multiplexer, or atomic ring). Compare memory barriers and cache coherency.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B106",
+    "category": "Category 6: OS & Concurrency",
+    "title": "OS Kernel & Concurrency Primitive 11",
+    "prompt": "Design and implement low-level concurrency primitive #11 (e.g. futex-based lock, read-write lock, epoll multiplexer, or atomic ring). Compare memory barriers and cache coherency.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B107",
+    "category": "Category 6: OS & Concurrency",
+    "title": "OS Kernel & Concurrency Primitive 12",
+    "prompt": "Design and implement low-level concurrency primitive #12 (e.g. futex-based lock, read-write lock, epoll multiplexer, or atomic ring). Compare memory barriers and cache coherency.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B108",
+    "category": "Category 6: OS & Concurrency",
+    "title": "OS Kernel & Concurrency Primitive 13",
+    "prompt": "Design and implement low-level concurrency primitive #13 (e.g. futex-based lock, read-write lock, epoll multiplexer, or atomic ring). Compare memory barriers and cache coherency.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B109",
+    "category": "Category 6: OS & Concurrency",
+    "title": "OS Kernel & Concurrency Primitive 14",
+    "prompt": "Design and implement low-level concurrency primitive #14 (e.g. futex-based lock, read-write lock, epoll multiplexer, or atomic ring). Compare memory barriers and cache coherency.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B110",
+    "category": "Category 6: OS & Concurrency",
+    "title": "OS Kernel & Concurrency Primitive 15",
+    "prompt": "Design and implement low-level concurrency primitive #15 (e.g. futex-based lock, read-write lock, epoll multiplexer, or atomic ring). Compare memory barriers and cache coherency.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B111",
+    "category": "Category 6: OS & Concurrency",
+    "title": "OS Kernel & Concurrency Primitive 16",
+    "prompt": "Design and implement low-level concurrency primitive #16 (e.g. futex-based lock, read-write lock, epoll multiplexer, or atomic ring). Compare memory barriers and cache coherency.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B112",
+    "category": "Category 6: OS & Concurrency",
+    "title": "OS Kernel & Concurrency Primitive 17",
+    "prompt": "Design and implement low-level concurrency primitive #17 (e.g. futex-based lock, read-write lock, epoll multiplexer, or atomic ring). Compare memory barriers and cache coherency.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B113",
+    "category": "Category 6: OS & Concurrency",
+    "title": "OS Kernel & Concurrency Primitive 18",
+    "prompt": "Design and implement low-level concurrency primitive #18 (e.g. futex-based lock, read-write lock, epoll multiplexer, or atomic ring). Compare memory barriers and cache coherency.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B114",
+    "category": "Category 6: OS & Concurrency",
+    "title": "OS Kernel & Concurrency Primitive 19",
+    "prompt": "Design and implement low-level concurrency primitive #19 (e.g. futex-based lock, read-write lock, epoll multiplexer, or atomic ring). Compare memory barriers and cache coherency.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B115",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Distributed Storage & DB Engine 1",
+    "prompt": "Implement distributed system subsystem #1 (WAL log recovery, Raft term election, 2-phase commit, or LSM compaction). Analyze CAP theorem tradeoffs and failure modes.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B116",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Distributed Storage & DB Engine 2",
+    "prompt": "Implement distributed system subsystem #2 (WAL log recovery, Raft term election, 2-phase commit, or LSM compaction). Analyze CAP theorem tradeoffs and failure modes.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B117",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Distributed Storage & DB Engine 3",
+    "prompt": "Implement distributed system subsystem #3 (WAL log recovery, Raft term election, 2-phase commit, or LSM compaction). Analyze CAP theorem tradeoffs and failure modes.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B118",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Distributed Storage & DB Engine 4",
+    "prompt": "Implement distributed system subsystem #4 (WAL log recovery, Raft term election, 2-phase commit, or LSM compaction). Analyze CAP theorem tradeoffs and failure modes.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B119",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Distributed Storage & DB Engine 5",
+    "prompt": "Implement distributed system subsystem #5 (WAL log recovery, Raft term election, 2-phase commit, or LSM compaction). Analyze CAP theorem tradeoffs and failure modes.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B120",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Distributed Storage & DB Engine 6",
+    "prompt": "Implement distributed system subsystem #6 (WAL log recovery, Raft term election, 2-phase commit, or LSM compaction). Analyze CAP theorem tradeoffs and failure modes.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B121",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Distributed Storage & DB Engine 7",
+    "prompt": "Implement distributed system subsystem #7 (WAL log recovery, Raft term election, 2-phase commit, or LSM compaction). Analyze CAP theorem tradeoffs and failure modes.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B122",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Distributed Storage & DB Engine 8",
+    "prompt": "Implement distributed system subsystem #8 (WAL log recovery, Raft term election, 2-phase commit, or LSM compaction). Analyze CAP theorem tradeoffs and failure modes.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B123",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Distributed Storage & DB Engine 9",
+    "prompt": "Implement distributed system subsystem #9 (WAL log recovery, Raft term election, 2-phase commit, or LSM compaction). Analyze CAP theorem tradeoffs and failure modes.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B124",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Distributed Storage & DB Engine 10",
+    "prompt": "Implement distributed system subsystem #10 (WAL log recovery, Raft term election, 2-phase commit, or LSM compaction). Analyze CAP theorem tradeoffs and failure modes.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B125",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Distributed Storage & DB Engine 11",
+    "prompt": "Implement distributed system subsystem #11 (WAL log recovery, Raft term election, 2-phase commit, or LSM compaction). Analyze CAP theorem tradeoffs and failure modes.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B126",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Distributed Storage & DB Engine 12",
+    "prompt": "Implement distributed system subsystem #12 (WAL log recovery, Raft term election, 2-phase commit, or LSM compaction). Analyze CAP theorem tradeoffs and failure modes.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B127",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Distributed Storage & DB Engine 13",
+    "prompt": "Implement distributed system subsystem #13 (WAL log recovery, Raft term election, 2-phase commit, or LSM compaction). Analyze CAP theorem tradeoffs and failure modes.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B128",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Distributed Storage & DB Engine 14",
+    "prompt": "Implement distributed system subsystem #14 (WAL log recovery, Raft term election, 2-phase commit, or LSM compaction). Analyze CAP theorem tradeoffs and failure modes.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B129",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Distributed Storage & DB Engine 15",
+    "prompt": "Implement distributed system subsystem #15 (WAL log recovery, Raft term election, 2-phase commit, or LSM compaction). Analyze CAP theorem tradeoffs and failure modes.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B130",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Distributed Storage & DB Engine 16",
+    "prompt": "Implement distributed system subsystem #16 (WAL log recovery, Raft term election, 2-phase commit, or LSM compaction). Analyze CAP theorem tradeoffs and failure modes.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B131",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Distributed Storage & DB Engine 17",
+    "prompt": "Implement distributed system subsystem #17 (WAL log recovery, Raft term election, 2-phase commit, or LSM compaction). Analyze CAP theorem tradeoffs and failure modes.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B132",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Distributed Storage & DB Engine 18",
+    "prompt": "Implement distributed system subsystem #18 (WAL log recovery, Raft term election, 2-phase commit, or LSM compaction). Analyze CAP theorem tradeoffs and failure modes.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B133",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Distributed Storage & DB Engine 19",
+    "prompt": "Implement distributed system subsystem #19 (WAL log recovery, Raft term election, 2-phase commit, or LSM compaction). Analyze CAP theorem tradeoffs and failure modes.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B134",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "AI / Transformer Engine Mechanism 1",
+    "prompt": "Implement SLM / Transformer core component #1 from scratch (RoPE positional encoding, SwiGLU forward pass, KV cache paging, or BPE tokenizer merges). Show mathematical formula and PyTorch/NumPy code.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B135",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "AI / Transformer Engine Mechanism 2",
+    "prompt": "Implement SLM / Transformer core component #2 from scratch (RoPE positional encoding, SwiGLU forward pass, KV cache paging, or BPE tokenizer merges). Show mathematical formula and PyTorch/NumPy code.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B136",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "AI / Transformer Engine Mechanism 3",
+    "prompt": "Implement SLM / Transformer core component #3 from scratch (RoPE positional encoding, SwiGLU forward pass, KV cache paging, or BPE tokenizer merges). Show mathematical formula and PyTorch/NumPy code.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B137",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "AI / Transformer Engine Mechanism 4",
+    "prompt": "Implement SLM / Transformer core component #4 from scratch (RoPE positional encoding, SwiGLU forward pass, KV cache paging, or BPE tokenizer merges). Show mathematical formula and PyTorch/NumPy code.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B138",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "AI / Transformer Engine Mechanism 5",
+    "prompt": "Implement SLM / Transformer core component #5 from scratch (RoPE positional encoding, SwiGLU forward pass, KV cache paging, or BPE tokenizer merges). Show mathematical formula and PyTorch/NumPy code.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B139",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "AI / Transformer Engine Mechanism 6",
+    "prompt": "Implement SLM / Transformer core component #6 from scratch (RoPE positional encoding, SwiGLU forward pass, KV cache paging, or BPE tokenizer merges). Show mathematical formula and PyTorch/NumPy code.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B140",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "AI / Transformer Engine Mechanism 7",
+    "prompt": "Implement SLM / Transformer core component #7 from scratch (RoPE positional encoding, SwiGLU forward pass, KV cache paging, or BPE tokenizer merges). Show mathematical formula and PyTorch/NumPy code.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B141",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "AI / Transformer Engine Mechanism 8",
+    "prompt": "Implement SLM / Transformer core component #8 from scratch (RoPE positional encoding, SwiGLU forward pass, KV cache paging, or BPE tokenizer merges). Show mathematical formula and PyTorch/NumPy code.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B142",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "AI / Transformer Engine Mechanism 9",
+    "prompt": "Implement SLM / Transformer core component #9 from scratch (RoPE positional encoding, SwiGLU forward pass, KV cache paging, or BPE tokenizer merges). Show mathematical formula and PyTorch/NumPy code.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B143",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "AI / Transformer Engine Mechanism 10",
+    "prompt": "Implement SLM / Transformer core component #10 from scratch (RoPE positional encoding, SwiGLU forward pass, KV cache paging, or BPE tokenizer merges). Show mathematical formula and PyTorch/NumPy code.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B144",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "AI / Transformer Engine Mechanism 11",
+    "prompt": "Implement SLM / Transformer core component #11 from scratch (RoPE positional encoding, SwiGLU forward pass, KV cache paging, or BPE tokenizer merges). Show mathematical formula and PyTorch/NumPy code.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B145",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "AI / Transformer Engine Mechanism 12",
+    "prompt": "Implement SLM / Transformer core component #12 from scratch (RoPE positional encoding, SwiGLU forward pass, KV cache paging, or BPE tokenizer merges). Show mathematical formula and PyTorch/NumPy code.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B146",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "AI / Transformer Engine Mechanism 13",
+    "prompt": "Implement SLM / Transformer core component #13 from scratch (RoPE positional encoding, SwiGLU forward pass, KV cache paging, or BPE tokenizer merges). Show mathematical formula and PyTorch/NumPy code.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B147",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "AI / Transformer Engine Mechanism 14",
+    "prompt": "Implement SLM / Transformer core component #14 from scratch (RoPE positional encoding, SwiGLU forward pass, KV cache paging, or BPE tokenizer merges). Show mathematical formula and PyTorch/NumPy code.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B148",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "AI / Transformer Engine Mechanism 15",
+    "prompt": "Implement SLM / Transformer core component #15 from scratch (RoPE positional encoding, SwiGLU forward pass, KV cache paging, or BPE tokenizer merges). Show mathematical formula and PyTorch/NumPy code.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B149",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "AI / Transformer Engine Mechanism 16",
+    "prompt": "Implement SLM / Transformer core component #16 from scratch (RoPE positional encoding, SwiGLU forward pass, KV cache paging, or BPE tokenizer merges). Show mathematical formula and PyTorch/NumPy code.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  },
+  {
+    "id": "B150",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "AI / Transformer Engine Mechanism 17",
+    "prompt": "Implement SLM / Transformer core component #17 from scratch (RoPE positional encoding, SwiGLU forward pass, KV cache paging, or BPE tokenizer merges). Show mathematical formula and PyTorch/NumPy code.",
+    "test_type": "rubric",
+    "target_tokens": 400
+  }
+]

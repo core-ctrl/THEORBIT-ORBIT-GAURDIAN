@@ -1,0 +1,902 @@
+[
+  {
+    "id": "C001",
+    "level": "L1 Basics",
+    "category": "Ground-Level: L1 Basics",
+    "title": "L1 Basics Drill #1",
+    "prompt": "L1 Basics Problem #1: Core programming basics: two pointers, sliding window, binary search, prefix sums, stack/queue, bit manipulation, recursion.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C002",
+    "level": "L1 Basics",
+    "category": "Ground-Level: L1 Basics",
+    "title": "L1 Basics Drill #2",
+    "prompt": "L1 Basics Problem #2: Core programming basics: two pointers, sliding window, binary search, prefix sums, stack/queue, bit manipulation, recursion.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C003",
+    "level": "L1 Basics",
+    "category": "Ground-Level: L1 Basics",
+    "title": "L1 Basics Drill #3",
+    "prompt": "L1 Basics Problem #3: Core programming basics: two pointers, sliding window, binary search, prefix sums, stack/queue, bit manipulation, recursion.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C004",
+    "level": "L1 Basics",
+    "category": "Ground-Level: L1 Basics",
+    "title": "L1 Basics Drill #4",
+    "prompt": "L1 Basics Problem #4: Core programming basics: two pointers, sliding window, binary search, prefix sums, stack/queue, bit manipulation, recursion.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C005",
+    "level": "L1 Basics",
+    "category": "Ground-Level: L1 Basics",
+    "title": "L1 Basics Drill #5",
+    "prompt": "L1 Basics Problem #5: Core programming basics: two pointers, sliding window, binary search, prefix sums, stack/queue, bit manipulation, recursion.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C006",
+    "level": "L1 Basics",
+    "category": "Ground-Level: L1 Basics",
+    "title": "L1 Basics Drill #6",
+    "prompt": "L1 Basics Problem #6: Core programming basics: two pointers, sliding window, binary search, prefix sums, stack/queue, bit manipulation, recursion.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C007",
+    "level": "L1 Basics",
+    "category": "Ground-Level: L1 Basics",
+    "title": "L1 Basics Drill #7",
+    "prompt": "L1 Basics Problem #7: Core programming basics: two pointers, sliding window, binary search, prefix sums, stack/queue, bit manipulation, recursion.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C008",
+    "level": "L1 Basics",
+    "category": "Ground-Level: L1 Basics",
+    "title": "L1 Basics Drill #8",
+    "prompt": "L1 Basics Problem #8: Core programming basics: two pointers, sliding window, binary search, prefix sums, stack/queue, bit manipulation, recursion.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C009",
+    "level": "L1 Basics",
+    "category": "Ground-Level: L1 Basics",
+    "title": "L1 Basics Drill #9",
+    "prompt": "L1 Basics Problem #9: Core programming basics: two pointers, sliding window, binary search, prefix sums, stack/queue, bit manipulation, recursion.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C010",
+    "level": "L1 Basics",
+    "category": "Ground-Level: L1 Basics",
+    "title": "L1 Basics Drill #10",
+    "prompt": "L1 Basics Problem #10: Core programming basics: two pointers, sliding window, binary search, prefix sums, stack/queue, bit manipulation, recursion.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C011",
+    "level": "L1 Basics",
+    "category": "Ground-Level: L1 Basics",
+    "title": "L1 Basics Drill #11",
+    "prompt": "L1 Basics Problem #11: Core programming basics: two pointers, sliding window, binary search, prefix sums, stack/queue, bit manipulation, recursion.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C012",
+    "level": "L1 Basics",
+    "category": "Ground-Level: L1 Basics",
+    "title": "L1 Basics Drill #12",
+    "prompt": "L1 Basics Problem #12: Core programming basics: two pointers, sliding window, binary search, prefix sums, stack/queue, bit manipulation, recursion.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C013",
+    "level": "L1 Basics",
+    "category": "Ground-Level: L1 Basics",
+    "title": "L1 Basics Drill #13",
+    "prompt": "L1 Basics Problem #13: Core programming basics: two pointers, sliding window, binary search, prefix sums, stack/queue, bit manipulation, recursion.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C014",
+    "level": "L1 Basics",
+    "category": "Ground-Level: L1 Basics",
+    "title": "L1 Basics Drill #14",
+    "prompt": "L1 Basics Problem #14: Core programming basics: two pointers, sliding window, binary search, prefix sums, stack/queue, bit manipulation, recursion.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C015",
+    "level": "L1 Basics",
+    "category": "Ground-Level: L1 Basics",
+    "title": "L1 Basics Drill #15",
+    "prompt": "L1 Basics Problem #15: Core programming basics: two pointers, sliding window, binary search, prefix sums, stack/queue, bit manipulation, recursion.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C016",
+    "level": "L1 Basics",
+    "category": "Ground-Level: L1 Basics",
+    "title": "L1 Basics Drill #16",
+    "prompt": "L1 Basics Problem #16: Core programming basics: two pointers, sliding window, binary search, prefix sums, stack/queue, bit manipulation, recursion.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C017",
+    "level": "L1 Basics",
+    "category": "Ground-Level: L1 Basics",
+    "title": "L1 Basics Drill #17",
+    "prompt": "L1 Basics Problem #17: Core programming basics: two pointers, sliding window, binary search, prefix sums, stack/queue, bit manipulation, recursion.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C018",
+    "level": "L1 Basics",
+    "category": "Ground-Level: L1 Basics",
+    "title": "L1 Basics Drill #18",
+    "prompt": "L1 Basics Problem #18: Core programming basics: two pointers, sliding window, binary search, prefix sums, stack/queue, bit manipulation, recursion.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C019",
+    "level": "L1 Basics",
+    "category": "Ground-Level: L1 Basics",
+    "title": "L1 Basics Drill #19",
+    "prompt": "L1 Basics Problem #19: Core programming basics: two pointers, sliding window, binary search, prefix sums, stack/queue, bit manipulation, recursion.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C020",
+    "level": "L1 Basics",
+    "category": "Ground-Level: L1 Basics",
+    "title": "L1 Basics Drill #20",
+    "prompt": "L1 Basics Problem #20: Core programming basics: two pointers, sliding window, binary search, prefix sums, stack/queue, bit manipulation, recursion.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C021",
+    "level": "L2 Core DS&A",
+    "category": "Ground-Level: L2 Core DS&A",
+    "title": "L2 Core DS&A Drill #1",
+    "prompt": "L2 Core DS&A Problem #1: Fundamental trees, graphs, heaps, Dijkstra, BFS/DFS, topological sort, Union-Find, 1D/2D DP.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C022",
+    "level": "L2 Core DS&A",
+    "category": "Ground-Level: L2 Core DS&A",
+    "title": "L2 Core DS&A Drill #2",
+    "prompt": "L2 Core DS&A Problem #2: Fundamental trees, graphs, heaps, Dijkstra, BFS/DFS, topological sort, Union-Find, 1D/2D DP.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C023",
+    "level": "L2 Core DS&A",
+    "category": "Ground-Level: L2 Core DS&A",
+    "title": "L2 Core DS&A Drill #3",
+    "prompt": "L2 Core DS&A Problem #3: Fundamental trees, graphs, heaps, Dijkstra, BFS/DFS, topological sort, Union-Find, 1D/2D DP.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C024",
+    "level": "L2 Core DS&A",
+    "category": "Ground-Level: L2 Core DS&A",
+    "title": "L2 Core DS&A Drill #4",
+    "prompt": "L2 Core DS&A Problem #4: Fundamental trees, graphs, heaps, Dijkstra, BFS/DFS, topological sort, Union-Find, 1D/2D DP.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C025",
+    "level": "L2 Core DS&A",
+    "category": "Ground-Level: L2 Core DS&A",
+    "title": "L2 Core DS&A Drill #5",
+    "prompt": "L2 Core DS&A Problem #5: Fundamental trees, graphs, heaps, Dijkstra, BFS/DFS, topological sort, Union-Find, 1D/2D DP.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C026",
+    "level": "L2 Core DS&A",
+    "category": "Ground-Level: L2 Core DS&A",
+    "title": "L2 Core DS&A Drill #6",
+    "prompt": "L2 Core DS&A Problem #6: Fundamental trees, graphs, heaps, Dijkstra, BFS/DFS, topological sort, Union-Find, 1D/2D DP.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C027",
+    "level": "L2 Core DS&A",
+    "category": "Ground-Level: L2 Core DS&A",
+    "title": "L2 Core DS&A Drill #7",
+    "prompt": "L2 Core DS&A Problem #7: Fundamental trees, graphs, heaps, Dijkstra, BFS/DFS, topological sort, Union-Find, 1D/2D DP.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C028",
+    "level": "L2 Core DS&A",
+    "category": "Ground-Level: L2 Core DS&A",
+    "title": "L2 Core DS&A Drill #8",
+    "prompt": "L2 Core DS&A Problem #8: Fundamental trees, graphs, heaps, Dijkstra, BFS/DFS, topological sort, Union-Find, 1D/2D DP.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C029",
+    "level": "L2 Core DS&A",
+    "category": "Ground-Level: L2 Core DS&A",
+    "title": "L2 Core DS&A Drill #9",
+    "prompt": "L2 Core DS&A Problem #9: Fundamental trees, graphs, heaps, Dijkstra, BFS/DFS, topological sort, Union-Find, 1D/2D DP.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C030",
+    "level": "L2 Core DS&A",
+    "category": "Ground-Level: L2 Core DS&A",
+    "title": "L2 Core DS&A Drill #10",
+    "prompt": "L2 Core DS&A Problem #10: Fundamental trees, graphs, heaps, Dijkstra, BFS/DFS, topological sort, Union-Find, 1D/2D DP.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C031",
+    "level": "L2 Core DS&A",
+    "category": "Ground-Level: L2 Core DS&A",
+    "title": "L2 Core DS&A Drill #11",
+    "prompt": "L2 Core DS&A Problem #11: Fundamental trees, graphs, heaps, Dijkstra, BFS/DFS, topological sort, Union-Find, 1D/2D DP.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C032",
+    "level": "L2 Core DS&A",
+    "category": "Ground-Level: L2 Core DS&A",
+    "title": "L2 Core DS&A Drill #12",
+    "prompt": "L2 Core DS&A Problem #12: Fundamental trees, graphs, heaps, Dijkstra, BFS/DFS, topological sort, Union-Find, 1D/2D DP.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C033",
+    "level": "L2 Core DS&A",
+    "category": "Ground-Level: L2 Core DS&A",
+    "title": "L2 Core DS&A Drill #13",
+    "prompt": "L2 Core DS&A Problem #13: Fundamental trees, graphs, heaps, Dijkstra, BFS/DFS, topological sort, Union-Find, 1D/2D DP.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C034",
+    "level": "L2 Core DS&A",
+    "category": "Ground-Level: L2 Core DS&A",
+    "title": "L2 Core DS&A Drill #14",
+    "prompt": "L2 Core DS&A Problem #14: Fundamental trees, graphs, heaps, Dijkstra, BFS/DFS, topological sort, Union-Find, 1D/2D DP.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C035",
+    "level": "L2 Core DS&A",
+    "category": "Ground-Level: L2 Core DS&A",
+    "title": "L2 Core DS&A Drill #15",
+    "prompt": "L2 Core DS&A Problem #15: Fundamental trees, graphs, heaps, Dijkstra, BFS/DFS, topological sort, Union-Find, 1D/2D DP.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C036",
+    "level": "L2 Core DS&A",
+    "category": "Ground-Level: L2 Core DS&A",
+    "title": "L2 Core DS&A Drill #16",
+    "prompt": "L2 Core DS&A Problem #16: Fundamental trees, graphs, heaps, Dijkstra, BFS/DFS, topological sort, Union-Find, 1D/2D DP.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C037",
+    "level": "L2 Core DS&A",
+    "category": "Ground-Level: L2 Core DS&A",
+    "title": "L2 Core DS&A Drill #17",
+    "prompt": "L2 Core DS&A Problem #17: Fundamental trees, graphs, heaps, Dijkstra, BFS/DFS, topological sort, Union-Find, 1D/2D DP.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C038",
+    "level": "L2 Core DS&A",
+    "category": "Ground-Level: L2 Core DS&A",
+    "title": "L2 Core DS&A Drill #18",
+    "prompt": "L2 Core DS&A Problem #18: Fundamental trees, graphs, heaps, Dijkstra, BFS/DFS, topological sort, Union-Find, 1D/2D DP.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C039",
+    "level": "L2 Core DS&A",
+    "category": "Ground-Level: L2 Core DS&A",
+    "title": "L2 Core DS&A Drill #19",
+    "prompt": "L2 Core DS&A Problem #19: Fundamental trees, graphs, heaps, Dijkstra, BFS/DFS, topological sort, Union-Find, 1D/2D DP.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C040",
+    "level": "L2 Core DS&A",
+    "category": "Ground-Level: L2 Core DS&A",
+    "title": "L2 Core DS&A Drill #20",
+    "prompt": "L2 Core DS&A Problem #20: Fundamental trees, graphs, heaps, Dijkstra, BFS/DFS, topological sort, Union-Find, 1D/2D DP.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C041",
+    "level": "L3 Math & Logic",
+    "category": "Ground-Level: L3 Math & Logic",
+    "title": "L3 Math & Logic Drill #1",
+    "prompt": "L3 Math & Logic Problem #1: Combinatorics, probability simulation, expected values, modular arithmetic, induction logic.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C042",
+    "level": "L3 Math & Logic",
+    "category": "Ground-Level: L3 Math & Logic",
+    "title": "L3 Math & Logic Drill #2",
+    "prompt": "L3 Math & Logic Problem #2: Combinatorics, probability simulation, expected values, modular arithmetic, induction logic.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C043",
+    "level": "L3 Math & Logic",
+    "category": "Ground-Level: L3 Math & Logic",
+    "title": "L3 Math & Logic Drill #3",
+    "prompt": "L3 Math & Logic Problem #3: Combinatorics, probability simulation, expected values, modular arithmetic, induction logic.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C044",
+    "level": "L3 Math & Logic",
+    "category": "Ground-Level: L3 Math & Logic",
+    "title": "L3 Math & Logic Drill #4",
+    "prompt": "L3 Math & Logic Problem #4: Combinatorics, probability simulation, expected values, modular arithmetic, induction logic.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C045",
+    "level": "L3 Math & Logic",
+    "category": "Ground-Level: L3 Math & Logic",
+    "title": "L3 Math & Logic Drill #5",
+    "prompt": "L3 Math & Logic Problem #5: Combinatorics, probability simulation, expected values, modular arithmetic, induction logic.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C046",
+    "level": "L3 Math & Logic",
+    "category": "Ground-Level: L3 Math & Logic",
+    "title": "L3 Math & Logic Drill #6",
+    "prompt": "L3 Math & Logic Problem #6: Combinatorics, probability simulation, expected values, modular arithmetic, induction logic.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C047",
+    "level": "L3 Math & Logic",
+    "category": "Ground-Level: L3 Math & Logic",
+    "title": "L3 Math & Logic Drill #7",
+    "prompt": "L3 Math & Logic Problem #7: Combinatorics, probability simulation, expected values, modular arithmetic, induction logic.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C048",
+    "level": "L3 Math & Logic",
+    "category": "Ground-Level: L3 Math & Logic",
+    "title": "L3 Math & Logic Drill #8",
+    "prompt": "L3 Math & Logic Problem #8: Combinatorics, probability simulation, expected values, modular arithmetic, induction logic.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C049",
+    "level": "L3 Math & Logic",
+    "category": "Ground-Level: L3 Math & Logic",
+    "title": "L3 Math & Logic Drill #9",
+    "prompt": "L3 Math & Logic Problem #9: Combinatorics, probability simulation, expected values, modular arithmetic, induction logic.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C050",
+    "level": "L3 Math & Logic",
+    "category": "Ground-Level: L3 Math & Logic",
+    "title": "L3 Math & Logic Drill #10",
+    "prompt": "L3 Math & Logic Problem #10: Combinatorics, probability simulation, expected values, modular arithmetic, induction logic.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C051",
+    "level": "L3 Math & Logic",
+    "category": "Ground-Level: L3 Math & Logic",
+    "title": "L3 Math & Logic Drill #11",
+    "prompt": "L3 Math & Logic Problem #11: Combinatorics, probability simulation, expected values, modular arithmetic, induction logic.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C052",
+    "level": "L3 Math & Logic",
+    "category": "Ground-Level: L3 Math & Logic",
+    "title": "L3 Math & Logic Drill #12",
+    "prompt": "L3 Math & Logic Problem #12: Combinatorics, probability simulation, expected values, modular arithmetic, induction logic.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C053",
+    "level": "L3 Math & Logic",
+    "category": "Ground-Level: L3 Math & Logic",
+    "title": "L3 Math & Logic Drill #13",
+    "prompt": "L3 Math & Logic Problem #13: Combinatorics, probability simulation, expected values, modular arithmetic, induction logic.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C054",
+    "level": "L3 Math & Logic",
+    "category": "Ground-Level: L3 Math & Logic",
+    "title": "L3 Math & Logic Drill #14",
+    "prompt": "L3 Math & Logic Problem #14: Combinatorics, probability simulation, expected values, modular arithmetic, induction logic.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C055",
+    "level": "L3 Math & Logic",
+    "category": "Ground-Level: L3 Math & Logic",
+    "title": "L3 Math & Logic Drill #15",
+    "prompt": "L3 Math & Logic Problem #15: Combinatorics, probability simulation, expected values, modular arithmetic, induction logic.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C056",
+    "level": "L4 Debugging",
+    "category": "Ground-Level: L4 Debugging",
+    "title": "L4 Debugging Drill #1",
+    "prompt": "L4 Debugging Problem #1: Off-by-one, mutable defaults, shallow copy bugs, race conditions, unhandled async exceptions, SQLi.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C057",
+    "level": "L4 Debugging",
+    "category": "Ground-Level: L4 Debugging",
+    "title": "L4 Debugging Drill #2",
+    "prompt": "L4 Debugging Problem #2: Off-by-one, mutable defaults, shallow copy bugs, race conditions, unhandled async exceptions, SQLi.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C058",
+    "level": "L4 Debugging",
+    "category": "Ground-Level: L4 Debugging",
+    "title": "L4 Debugging Drill #3",
+    "prompt": "L4 Debugging Problem #3: Off-by-one, mutable defaults, shallow copy bugs, race conditions, unhandled async exceptions, SQLi.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C059",
+    "level": "L4 Debugging",
+    "category": "Ground-Level: L4 Debugging",
+    "title": "L4 Debugging Drill #4",
+    "prompt": "L4 Debugging Problem #4: Off-by-one, mutable defaults, shallow copy bugs, race conditions, unhandled async exceptions, SQLi.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C060",
+    "level": "L4 Debugging",
+    "category": "Ground-Level: L4 Debugging",
+    "title": "L4 Debugging Drill #5",
+    "prompt": "L4 Debugging Problem #5: Off-by-one, mutable defaults, shallow copy bugs, race conditions, unhandled async exceptions, SQLi.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C061",
+    "level": "L4 Debugging",
+    "category": "Ground-Level: L4 Debugging",
+    "title": "L4 Debugging Drill #6",
+    "prompt": "L4 Debugging Problem #6: Off-by-one, mutable defaults, shallow copy bugs, race conditions, unhandled async exceptions, SQLi.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C062",
+    "level": "L4 Debugging",
+    "category": "Ground-Level: L4 Debugging",
+    "title": "L4 Debugging Drill #7",
+    "prompt": "L4 Debugging Problem #7: Off-by-one, mutable defaults, shallow copy bugs, race conditions, unhandled async exceptions, SQLi.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C063",
+    "level": "L4 Debugging",
+    "category": "Ground-Level: L4 Debugging",
+    "title": "L4 Debugging Drill #8",
+    "prompt": "L4 Debugging Problem #8: Off-by-one, mutable defaults, shallow copy bugs, race conditions, unhandled async exceptions, SQLi.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C064",
+    "level": "L4 Debugging",
+    "category": "Ground-Level: L4 Debugging",
+    "title": "L4 Debugging Drill #9",
+    "prompt": "L4 Debugging Problem #9: Off-by-one, mutable defaults, shallow copy bugs, race conditions, unhandled async exceptions, SQLi.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C065",
+    "level": "L4 Debugging",
+    "category": "Ground-Level: L4 Debugging",
+    "title": "L4 Debugging Drill #10",
+    "prompt": "L4 Debugging Problem #10: Off-by-one, mutable defaults, shallow copy bugs, race conditions, unhandled async exceptions, SQLi.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C066",
+    "level": "L4 Debugging",
+    "category": "Ground-Level: L4 Debugging",
+    "title": "L4 Debugging Drill #11",
+    "prompt": "L4 Debugging Problem #11: Off-by-one, mutable defaults, shallow copy bugs, race conditions, unhandled async exceptions, SQLi.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C067",
+    "level": "L4 Debugging",
+    "category": "Ground-Level: L4 Debugging",
+    "title": "L4 Debugging Drill #12",
+    "prompt": "L4 Debugging Problem #12: Off-by-one, mutable defaults, shallow copy bugs, race conditions, unhandled async exceptions, SQLi.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C068",
+    "level": "L4 Debugging",
+    "category": "Ground-Level: L4 Debugging",
+    "title": "L4 Debugging Drill #13",
+    "prompt": "L4 Debugging Problem #13: Off-by-one, mutable defaults, shallow copy bugs, race conditions, unhandled async exceptions, SQLi.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C069",
+    "level": "L4 Debugging",
+    "category": "Ground-Level: L4 Debugging",
+    "title": "L4 Debugging Drill #14",
+    "prompt": "L4 Debugging Problem #14: Off-by-one, mutable defaults, shallow copy bugs, race conditions, unhandled async exceptions, SQLi.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C070",
+    "level": "L4 Debugging",
+    "category": "Ground-Level: L4 Debugging",
+    "title": "L4 Debugging Drill #15",
+    "prompt": "L4 Debugging Problem #15: Off-by-one, mutable defaults, shallow copy bugs, race conditions, unhandled async exceptions, SQLi.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C071",
+    "level": "L5 Databases & Distributed",
+    "category": "Ground-Level: L5 Databases & Distributed",
+    "title": "L5 Databases & Distributed Drill #1",
+    "prompt": "L5 Databases & Distributed Problem #1: In-memory key-value store, LRU cache, sliding window rate limiter, B-tree search.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C072",
+    "level": "L5 Databases & Distributed",
+    "category": "Ground-Level: L5 Databases & Distributed",
+    "title": "L5 Databases & Distributed Drill #2",
+    "prompt": "L5 Databases & Distributed Problem #2: In-memory key-value store, LRU cache, sliding window rate limiter, B-tree search.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C073",
+    "level": "L5 Databases & Distributed",
+    "category": "Ground-Level: L5 Databases & Distributed",
+    "title": "L5 Databases & Distributed Drill #3",
+    "prompt": "L5 Databases & Distributed Problem #3: In-memory key-value store, LRU cache, sliding window rate limiter, B-tree search.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C074",
+    "level": "L5 Databases & Distributed",
+    "category": "Ground-Level: L5 Databases & Distributed",
+    "title": "L5 Databases & Distributed Drill #4",
+    "prompt": "L5 Databases & Distributed Problem #4: In-memory key-value store, LRU cache, sliding window rate limiter, B-tree search.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C075",
+    "level": "L5 Databases & Distributed",
+    "category": "Ground-Level: L5 Databases & Distributed",
+    "title": "L5 Databases & Distributed Drill #5",
+    "prompt": "L5 Databases & Distributed Problem #5: In-memory key-value store, LRU cache, sliding window rate limiter, B-tree search.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C076",
+    "level": "L5 Databases & Distributed",
+    "category": "Ground-Level: L5 Databases & Distributed",
+    "title": "L5 Databases & Distributed Drill #6",
+    "prompt": "L5 Databases & Distributed Problem #6: In-memory key-value store, LRU cache, sliding window rate limiter, B-tree search.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C077",
+    "level": "L5 Databases & Distributed",
+    "category": "Ground-Level: L5 Databases & Distributed",
+    "title": "L5 Databases & Distributed Drill #7",
+    "prompt": "L5 Databases & Distributed Problem #7: In-memory key-value store, LRU cache, sliding window rate limiter, B-tree search.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C078",
+    "level": "L5 Databases & Distributed",
+    "category": "Ground-Level: L5 Databases & Distributed",
+    "title": "L5 Databases & Distributed Drill #8",
+    "prompt": "L5 Databases & Distributed Problem #8: In-memory key-value store, LRU cache, sliding window rate limiter, B-tree search.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C079",
+    "level": "L5 Databases & Distributed",
+    "category": "Ground-Level: L5 Databases & Distributed",
+    "title": "L5 Databases & Distributed Drill #9",
+    "prompt": "L5 Databases & Distributed Problem #9: In-memory key-value store, LRU cache, sliding window rate limiter, B-tree search.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C080",
+    "level": "L5 Databases & Distributed",
+    "category": "Ground-Level: L5 Databases & Distributed",
+    "title": "L5 Databases & Distributed Drill #10",
+    "prompt": "L5 Databases & Distributed Problem #10: In-memory key-value store, LRU cache, sliding window rate limiter, B-tree search.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C081",
+    "level": "L6 AI/SLM Systems",
+    "category": "Ground-Level: L6 AI/SLM Systems",
+    "title": "L6 AI/SLM Systems Drill #1",
+    "prompt": "L6 AI/SLM Systems Problem #1: Tiny scalar autograd Value class, dot-product attention, softmax, cross-entropy, LoRA update math.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C082",
+    "level": "L6 AI/SLM Systems",
+    "category": "Ground-Level: L6 AI/SLM Systems",
+    "title": "L6 AI/SLM Systems Drill #2",
+    "prompt": "L6 AI/SLM Systems Problem #2: Tiny scalar autograd Value class, dot-product attention, softmax, cross-entropy, LoRA update math.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C083",
+    "level": "L6 AI/SLM Systems",
+    "category": "Ground-Level: L6 AI/SLM Systems",
+    "title": "L6 AI/SLM Systems Drill #3",
+    "prompt": "L6 AI/SLM Systems Problem #3: Tiny scalar autograd Value class, dot-product attention, softmax, cross-entropy, LoRA update math.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C084",
+    "level": "L6 AI/SLM Systems",
+    "category": "Ground-Level: L6 AI/SLM Systems",
+    "title": "L6 AI/SLM Systems Drill #4",
+    "prompt": "L6 AI/SLM Systems Problem #4: Tiny scalar autograd Value class, dot-product attention, softmax, cross-entropy, LoRA update math.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C085",
+    "level": "L6 AI/SLM Systems",
+    "category": "Ground-Level: L6 AI/SLM Systems",
+    "title": "L6 AI/SLM Systems Drill #5",
+    "prompt": "L6 AI/SLM Systems Problem #5: Tiny scalar autograd Value class, dot-product attention, softmax, cross-entropy, LoRA update math.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C086",
+    "level": "L6 AI/SLM Systems",
+    "category": "Ground-Level: L6 AI/SLM Systems",
+    "title": "L6 AI/SLM Systems Drill #6",
+    "prompt": "L6 AI/SLM Systems Problem #6: Tiny scalar autograd Value class, dot-product attention, softmax, cross-entropy, LoRA update math.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C087",
+    "level": "L6 AI/SLM Systems",
+    "category": "Ground-Level: L6 AI/SLM Systems",
+    "title": "L6 AI/SLM Systems Drill #7",
+    "prompt": "L6 AI/SLM Systems Problem #7: Tiny scalar autograd Value class, dot-product attention, softmax, cross-entropy, LoRA update math.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C088",
+    "level": "L6 AI/SLM Systems",
+    "category": "Ground-Level: L6 AI/SLM Systems",
+    "title": "L6 AI/SLM Systems Drill #8",
+    "prompt": "L6 AI/SLM Systems Problem #8: Tiny scalar autograd Value class, dot-product attention, softmax, cross-entropy, LoRA update math.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C089",
+    "level": "L6 AI/SLM Systems",
+    "category": "Ground-Level: L6 AI/SLM Systems",
+    "title": "L6 AI/SLM Systems Drill #9",
+    "prompt": "L6 AI/SLM Systems Problem #9: Tiny scalar autograd Value class, dot-product attention, softmax, cross-entropy, LoRA update math.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C090",
+    "level": "L6 AI/SLM Systems",
+    "category": "Ground-Level: L6 AI/SLM Systems",
+    "title": "L6 AI/SLM Systems Drill #10",
+    "prompt": "L6 AI/SLM Systems Problem #10: Tiny scalar autograd Value class, dot-product attention, softmax, cross-entropy, LoRA update math.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "unit_test",
+    "target_tokens": 300
+  },
+  {
+    "id": "C091",
+    "level": "L7 Security",
+    "category": "Ground-Level: L7 Security",
+    "title": "L7 Security Drill #1",
+    "prompt": "L7 Security Problem #1: SQL injection parameterized patch, XSS escape function, path traversal check, HMAC auth verification.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C092",
+    "level": "L7 Security",
+    "category": "Ground-Level: L7 Security",
+    "title": "L7 Security Drill #2",
+    "prompt": "L7 Security Problem #2: SQL injection parameterized patch, XSS escape function, path traversal check, HMAC auth verification.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C093",
+    "level": "L7 Security",
+    "category": "Ground-Level: L7 Security",
+    "title": "L7 Security Drill #3",
+    "prompt": "L7 Security Problem #3: SQL injection parameterized patch, XSS escape function, path traversal check, HMAC auth verification.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C094",
+    "level": "L7 Security",
+    "category": "Ground-Level: L7 Security",
+    "title": "L7 Security Drill #4",
+    "prompt": "L7 Security Problem #4: SQL injection parameterized patch, XSS escape function, path traversal check, HMAC auth verification.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C095",
+    "level": "L7 Security",
+    "category": "Ground-Level: L7 Security",
+    "title": "L7 Security Drill #5",
+    "prompt": "L7 Security Problem #5: SQL injection parameterized patch, XSS escape function, path traversal check, HMAC auth verification.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C096",
+    "level": "L7 Security",
+    "category": "Ground-Level: L7 Security",
+    "title": "L7 Security Drill #6",
+    "prompt": "L7 Security Problem #6: SQL injection parameterized patch, XSS escape function, path traversal check, HMAC auth verification.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C097",
+    "level": "L7 Security",
+    "category": "Ground-Level: L7 Security",
+    "title": "L7 Security Drill #7",
+    "prompt": "L7 Security Problem #7: SQL injection parameterized patch, XSS escape function, path traversal check, HMAC auth verification.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C098",
+    "level": "L7 Security",
+    "category": "Ground-Level: L7 Security",
+    "title": "L7 Security Drill #8",
+    "prompt": "L7 Security Problem #8: SQL injection parameterized patch, XSS escape function, path traversal check, HMAC auth verification.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C099",
+    "level": "L7 Security",
+    "category": "Ground-Level: L7 Security",
+    "title": "L7 Security Drill #9",
+    "prompt": "L7 Security Problem #9: SQL injection parameterized patch, XSS escape function, path traversal check, HMAC auth verification.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  },
+  {
+    "id": "C100",
+    "level": "L7 Security",
+    "category": "Ground-Level: L7 Security",
+    "title": "L7 Security Drill #10",
+    "prompt": "L7 Security Problem #10: SQL injection parameterized patch, XSS escape function, path traversal check, HMAC auth verification.\nProvide: 1. Approach, 2. Complete solution code, 3. Edge cases, 4. Time & space complexity.",
+    "test_type": "rubric",
+    "target_tokens": 300
+  }
+]

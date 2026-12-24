@@ -1,0 +1,15 @@
+{
+  "stage": "Stage B Rejection-Sampling Self-Improvement",
+  "model_path": "guardian/weights/gguf/orbit_coder_stage_a_q5_k_m.gguf",
+  "num_candidates_per_problem": 8,
+  "temperatures": [0.2, 0.28, 0.36, 0.44, 0.52, 0.6, 0.68, 0.76],
+  "rejection_criteria": {
+    "min_code_execution_score": 80.0,
+    "min_rubric_score": 60.0,
+    "require_7_sections": true,
+    "max_placeholder_occurrences": 0
+  },
+  "harvest_dpo_pairs": true,
+  "dpo_score_margin_min": 15.0,
+  "rounds": 2
+}

@@ -1,0 +1,15 @@
+{
+  "stage": "Stage C Direct Preference Optimization (DPO)",
+  "base_model": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+  "initial_adapter": "guardian/weights/stage_a_adapter",
+  "beta": 0.1,
+  "learning_rate": 5e-06,
+  "lr_scheduler": "cosine",
+  "gradient_accumulation_steps": 16,
+  "per_device_batch_size": 1,
+  "max_seq_len": 768,
+  "epochs": 1,
+  "optimizer": "paged_adamw_8bit",
+  "reference_computation": "peft_disable_adapter_in_place",
+  "output_adapter": "guardian/weights/stage_c_dpo_adapter"
+}

@@ -1,0 +1,31 @@
+{
+  "model_name": "Orbit-Guardian-SLM-0.5B",
+  "precision": "fp16",
+  "timestamp": "2026-10-21 18:23:57 UTC",
+  "files": {
+    "chat_template.jinja": {
+      "sha256": "8aa40ce145adb73cb3a75194dc0224702a95850ec5275cabb728496bbd749fc6",
+      "size_bytes": 2561
+    },
+    "config.json": {
+      "sha256": "d55ea06ccac9c55e5e2f2877876f5babddcd3943845d6c54588c2e1558e6c27c",
+      "size_bytes": 1340
+    },
+    "generation_config.json": {
+      "sha256": "19b7e823bdacb96cac64b825261e815c3db52cbfb544dff9b7fd6e6da90140d7",
+      "size_bytes": 257
+    },
+    "model.safetensors": {
+      "sha256": "afffeb79f6c318d1f7c93686ee25177bb948e28c95d4e49faee2c8f9f3f09732",
+      "size_bytes": 988097536
+    },
+    "tokenizer.json": {
+      "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8",
+      "size_bytes": 11421892
+    },
+    "tokenizer_config.json": {
+      "sha256": "af8f860ca95ed086e596b865476e5312dc043355df6b8c4ae83f437199358535",
+      "size_bytes": 723
+    }
+  }
+}

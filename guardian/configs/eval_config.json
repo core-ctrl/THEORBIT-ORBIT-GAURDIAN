@@ -1,0 +1,24 @@
+{
+  "target_wall_time_minutes": 15.0,
+  "baseline_report": "guardian/reports/eval_report_set_a_baseline.json",
+  "sets": {
+    "set_a": "guardian/eval/sets/set_a_original_40.json",
+    "set_b": "guardian/eval/sets/set_b_heldout_150.json",
+    "set_c": "guardian/eval/sets/set_c_ground_100.json"
+  },
+  "rubric_weights": {
+    "reasoning": 25,
+    "code": 20,
+    "edge_cases": 15,
+    "constraints": 15,
+    "complexity": 10,
+    "debugging": 10,
+    "tradeoffs": 5
+  },
+  "passing_gates": {
+    "overall_score_pct": 65.0,
+    "category_score_min_pct": 50.0,
+    "im_end_leak_max": 0,
+    "eval_runtime_max_min": 15.0
+  }
+}

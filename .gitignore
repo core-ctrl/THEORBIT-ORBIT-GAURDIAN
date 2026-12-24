@@ -1,0 +1,69 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.dll
+*.dylib
+*.exe
+
+# Environments and caches
+.venv/
+venv/
+ENV/
+env/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.cache/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables & local secrets
+.env
+!.env.example
+
+# Crash logs and diagnostic dumps
+hs_err_*.log
+replay_*.log
+*.log
+
+# Large Machine Learning Weights, Checkpoints & Binaries (>50MB / unsupported by Git)
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.onnx
+*.bin
+*.npz
+*.zip
+*.tar.gz
+weights/*.npz
+guardian/bin/
+guardian/models/
+guardian/checkpoints/
+guardian/checkpoints_curriculum/
+guardian/checkpoints_native/
+guardian/weights/adapter/*.safetensors
+guardian/weights/gguf/
+guardian/weights/merged_fp16/*.safetensors
+guardian/weights/onnx/
+
+# Large Datasets (>20MB)
+guardian/data/
+guardian/v2/data/
+
+# External reference repositories (cloned 3rd party codebases)
+reference/
+
+# Rust build artifacts & local databases
+rust/target/
+target/
+*.db
+*.sqlite
+*.sqlite3

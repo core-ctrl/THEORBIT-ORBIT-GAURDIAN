@@ -1,0 +1,282 @@
+[
+  {
+    "id": "Q01",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "Dynamic Shortest Paths",
+    "prompt": "Given a directed graph with up to 200,000 vertices and 1,000,000 weighted edges, process 100,000 operations that insert edges, delete edges, and query the shortest path between two vertices. Edge weights are nonnegative. Design an algorithm that handles updates efficiently. Implement it in Python, explain when recomputing Dijkstra is unavoidable for your approach, and compare its complexity with more advanced dynamic graph algorithms. Include disconnected graphs and repeated updates.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q02",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "The Adversarial Sliding Window",
+    "prompt": "Given an integer array of length 10^7, answer 500,000 queries. Each query provides a range [L, R] and asks for the maximum frequency of any value in that range. Values may repeat millions of times, and the queries are known in advance. Implement an offline algorithm, analyze its time and memory complexity, and compare it with a segment tree or Mo's algorithm. Explain which approach wins under different constraints.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q03",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "Constrained Subset Optimization",
+    "prompt": "Given 200 items, each with weight, value, and category, select a subset maximizing total value. Total weight must not exceed W, at most three items may be selected from any category, and certain item pairs cannot coexist. Provide an exact algorithm when the capacity is small, a scalable alternative when it is large, and a proof or counterexample for each claimed optimality guarantee.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q04",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "Streaming Median Under Deletion",
+    "prompt": "Process 10 million integers in a stream. Support insertion, deletion of an existing value, and retrieval of the median at any time. Duplicates are allowed, and deletions may target any occurrence. Implement a data structure with logarithmic update operations. Handle lazy deletion, duplicate values across heaps, stale heap entries, and memory growth. Supply randomized differential tests against a simple sorted-list reference implementation.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q05",
+    "category": "Category 1: Advanced Algorithms",
+    "title": "The Optimal Task Scheduler",
+    "prompt": "There are 5,000 tasks with dependencies, deadlines, resource requirements, and setup costs that depend on the preceding task. Some tasks can run in parallel. Minimize total weighted tardiness under a fixed resource budget. Formulate the optimization problem, identify its computational difficulty, implement a heuristic, and compare the results against an exact solver on small instances. Never claim that a heuristic is globally optimal without proof.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q06",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "Find the Hidden Invariant",
+    "prompt": "An array supports range addition and range-sum queries. A developer proposes a lazy segment tree but updates only the sum at each fully covered node, not its children or lazy tag. Construct the smallest counterexample that breaks the implementation. Then derive the correct invariant, implement the repair, and prove correctness using induction over tree operations.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q07",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "The Misleading Probability Puzzle",
+    "prompt": "Three boxes contain red and blue balls. One box contains two red balls, one contains two blue balls, and one contains one of each. A randomly selected box yields a randomly selected red ball. Calculate the probability that the other ball in the same box is red. Explain why choosing a box uniformly and observing a red ball are not equivalent probability experiments. Implement a simulation that converges to the correct result.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q08",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "Prove or Disprove the Greedy Algorithm",
+    "prompt": "Given intervals with positive weights, select a non-overlapping subset maximizing total weight. A proposed algorithm repeatedly chooses the interval with the highest weight divided by duration. Construct a counterexample, implement weighted interval scheduling with binary search and dynamic programming, and prove the recurrence. Explain why sorting by earliest finish time works for the unweighted problem but does not solve the weighted version.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q09",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "Recover the Missing Logical Rule",
+    "prompt": "A black-box Boolean function accepts n Boolean inputs and returns one Boolean output. You may query it at most 2n+5 times. The function is promised to be either a conjunction of literals or a disjunction of literals. Design an adaptive identification strategy, state the assumptions needed for uniqueness, and explain what happens for constant functions and degenerate inputs. Prove the query bound or demonstrate why the proposed bound needs adjustment.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q10",
+    "category": "Category 2: Deep Logic & Proofs",
+    "title": "Integer Overflow and Mathematical Correctness",
+    "prompt": "Design a program that multiplies two signed 64-bit integers and returns the exact result if it fits in a signed 64-bit integer, otherwise reports overflow. Implement it without relying on undefined behavior in C. Explain the boundary cases, including the minimum signed integer multiplied by -1, and create tests that distinguish mathematical integers from fixed-width machine integers.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q11",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "Build a B-Tree",
+    "prompt": "Implement a disk-oriented B-tree with insertion, deletion, lookup, split, merge, and persistence. After every mutation, validate ordering, child counts, minimum occupancy, and equal leaf depth. Simulate interrupted writes and explain how recovery preserves tree integrity.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q12",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "Design a Memory Allocator",
+    "prompt": "Implement a simulated allocator over a fixed-size memory arena. Support allocation, freeing, alignment, coalescing adjacent free blocks, and fragmentation statistics. Compare first-fit, best-fit, and buddy allocation. Test double frees, invalid pointers, alignment overflow, and allocation failure.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q13",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "Persistent Hash Map",
+    "prompt": "Create a hash map supporting insert, update, delete, and lookup across restarts. It must survive truncated log records, hash collisions, and crashes during compaction. Implement checksums, recovery scanning, and atomic snapshot replacement. Demonstrate that a partially written record is never mistaken for a valid committed update.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q14",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "Implement an LRU-K Cache",
+    "prompt": "Build a concurrent cache that uses the last K access timestamps to determine eviction priority. Support TTLs, concurrent requests, pinned entries, and bounded capacity. Explain the difference between LRU and LRU-K, design deterministic fake-clock tests, and prevent stale timestamps from causing incorrect eviction.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q15",
+    "category": "Category 3: Data Structures & Memory",
+    "title": "Compressed Trie with Wildcards",
+    "prompt": "Implement a compressed prefix trie that supports insertions, deletions, prefix queries, wildcard matching, and approximate search with edit distance at most one. Specify the wildcard grammar, handle Unicode consistently, and benchmark memory consumption against a normal trie. Prove that compression and deletion preserve every remaining key.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q16",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "The Broken LRU Cache",
+    "prompt": "Debug this implementation: class LRU: def __init__(self, capacity): self.capacity = capacity; self.data = {} def get(self, key): if key not in self.data: return -1; return self.data[key] def put(self, key, value): if len(self.data) >= self.capacity: self.data.pop(next(iter(self.data))); self.data[key] = value. Identify every correctness issue, including access ordering, updates to existing keys, and zero capacity. Replace it with a correct O(1) implementation and provide adversarial tests.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q17",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Diagnose a Deadlock",
+    "prompt": "Two threads acquire locks A and B in opposite orders. Add a third thread that acquires A, releases it, then acquires B. Construct an execution trace demonstrating the deadlock. Repair the design using a global lock ordering or another justified strategy. Explain the difference between deadlock, livelock, and starvation, and test the repair with controlled scheduling.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q18",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Fix the Async Task Leak",
+    "prompt": "An asynchronous Python server creates a background task for each request. When the client disconnects, the response coroutine is cancelled, but the background task continues running and sometimes writes to a closed resource. Implement structured cancellation, resource cleanup, and bounded task creation. Handle cancellation during cleanup and demonstrate that repeated disconnects do not cause unbounded memory or task growth.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q19",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Find the Race in Inventory Updates",
+    "prompt": "A service reads inventory quantity 1, checks that it is positive, and then decrements it. Two requests can execute concurrently. Reproduce the bug, fix it using an atomic database operation or appropriate transaction isolation, and explain why a Python mutex is insufficient when multiple application processes access the same database.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q20",
+    "category": "Category 4: Debugging & Forensics",
+    "title": "Diagnose a Subtle Memory Bug in C",
+    "prompt": "A C program stores pointers to elements of a dynamically growing array. When capacity is exceeded, realloc may move the allocation. Construct a minimal failure, repair pointer invalidation, and discuss ownership, use-after-free, integer overflow in capacity calculations, and allocation failure. Include AddressSanitizer-compatible tests.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q21",
+    "category": "Category 5: Advanced Python",
+    "title": "Python-Like Expression Evaluator",
+    "prompt": "Build a parser and evaluator for arithmetic, comparisons, Boolean operators, variables, function calls, and conditional expressions. Correctly handle precedence, associativity, short-circuiting, and syntax errors. Do not use eval() or exec().",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q22",
+    "category": "Category 5: Advanced Python",
+    "title": "Dependency-Aware Decorator System",
+    "prompt": "Create decorators for memoization, retry, timeout, and logging. Their composition order must be explicit and testable for both synchronous and asynchronous functions. Handle exceptions, cancellation, argument hashing, recursive calls, and cache invalidation. Explain why a timeout implemented with a thread cannot reliably terminate arbitrary running code.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q23",
+    "category": "Category 5: Advanced Python",
+    "title": "Build a Static Type Checker",
+    "prompt": "Implement a small type checker supporting integers, strings, Boolean expressions, functions, generic lists, and optional values. Detect invalid operations before execution. Implement type unification for a limited polymorphic function system and report useful source locations. Clearly state which language features are outside the supported subset.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q24",
+    "category": "Category 5: Advanced Python",
+    "title": "Reproduce Closure and Scope Semantics",
+    "prompt": "Implement nested scopes, closures, mutable captured variables, recursion, and shadowing in a toy interpreter. Construct tests that distinguish lexical scoping from dynamic scoping. Explain the difference between binding a variable name and capturing its value, and support recursive local functions without leaking them into unrelated scopes.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q25",
+    "category": "Category 5: Advanced Python",
+    "title": "Build a Property-Based Testing Engine",
+    "prompt": "Implement a small testing framework that generates structured random inputs, shrinks failing cases, records reproducible seeds, and supports invariants. Given a failing test on a 1,000-element array, shrink it to a minimal counterexample. Explain how shrinking can accidentally remove the conditions needed to reproduce a failure and how to guard against flaky tests.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q26",
+    "category": "Category 6: OS & Concurrency",
+    "title": "Build a Cooperative Task Scheduler",
+    "prompt": "Implement a scheduler for thousands of simulated tasks supporting priorities, yielding, cancellation, timers, and fairness. Prove that continuously runnable low-priority tasks eventually progress under your scheduling policy. Measure overhead and test starvation.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q27",
+    "category": "Category 6: OS & Concurrency",
+    "title": "Simulate Virtual Memory and TLB",
+    "prompt": "Build a virtual-memory simulator with page tables, TLB caching, demand paging, and page replacement. Compare FIFO, LRU, and Clock replacement algorithms. Include dirty pages, page faults, and memory pressure. Produce traces that expose Belady's anomaly and explain why it does not affect every replacement policy.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q28",
+    "category": "Category 6: OS & Concurrency",
+    "title": "Design a Crash-Safe File Writer",
+    "prompt": "Implement an append-only file format with checksummed records, commit markers, recovery scanning, and compaction. Simulate crashes after each individual write. Specify the required filesystem durability assumptions and explain why calling flush() is not always equivalent to durable persistence.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q29",
+    "category": "Category 6: OS & Concurrency",
+    "title": "Build a Process Supervisor",
+    "prompt": "Implement a supervisor that starts worker processes, detects unexpected exits, restarts them with exponential backoff, and shuts them down gracefully. Prevent restart storms, orphan processes, duplicated scheduled work, and shutdown deadlocks. Include a fake process abstraction for deterministic testing.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q30",
+    "category": "Category 6: OS & Concurrency",
+    "title": "Work-Stealing Thread-Pool Simulator",
+    "prompt": "Build a scheduler with multiple worker queues and work stealing. Support nested tasks, task cancellation, and bounded resources. Explain why naive blocking tasks can deadlock a fixed-size pool. Create a simulator that exposes the failure and compare work stealing with a centralized queue.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q31",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Transactional Key-Value Storage",
+    "prompt": "Build a store supporting atomic batches, write-ahead logging, snapshots, and recovery. If the process crashes during a batch, recovery must expose either all of the committed batch or none of it. Define commit semantics, test every crash point, and justify the durability guarantees.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q32",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Raft Consensus Simulator",
+    "prompt": "Simulate five nodes with leader election, replicated logs, term numbers, and network partitions. Demonstrate that two conflicting entries cannot both be committed at the same log index. Test delayed messages, duplicate messages, node restarts, and loss of a majority. Distinguish a simulator from a production-ready consensus implementation.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q33",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Reliable Event Processor & Outbox",
+    "prompt": "Implement event ingestion with retries, deduplication, checkpoints, and dead-letter handling. A worker can crash after updating a database but before acknowledging the event. Design the processing protocol, specify delivery semantics, and prevent duplicate business effects using transactions or downstream idempotency.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q34",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Mini SQL Query Engine",
+    "prompt": "Parse a subset of SQL supporting filters, projections, joins, grouping, aggregates, and ordering. Build a query plan, compare nested-loop and hash joins, and implement a simple cost estimator. Test NULL semantics, duplicate rows, empty inputs, and ambiguous column names.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q35",
+    "category": "Category 7: Databases & Dist Systems",
+    "title": "Optimistic Concurrency-Control Engine",
+    "prompt": "Implement transactions with read sets, write sets, version numbers, and commit-time validation. Simulate write-write conflicts, read-write conflicts, and write skew. Define the isolation guarantee and show which anomalies remain possible under your chosen protocol.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q36",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "Tiny Autograd Engine",
+    "prompt": "Build automatic differentiation for scalar computational graphs. Support addition, multiplication, exponentiation, and common differentiable functions. Implement reverse-mode differentiation, topological traversal, gradient accumulation, and graph reuse rules. Compare gradients with finite differences and PyTorch on randomized inputs.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q37",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "Tokenizer From Scratch",
+    "prompt": "Implement a byte-pair encoding tokenizer with training, encoding, decoding, vocabulary limits, and special tokens. Handle Unicode, unseen inputs, deterministic tie-breaking, and reserved tokens. Test that encoding and decoding preserve text under the specified normalization policy.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q38",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "Miniature Transformer",
+    "prompt": "Build a small decoder-only Transformer in PyTorch with token embeddings, positional information, causal self-attention, residual connections, normalization, and a language-modeling loss. Prove that future tokens cannot influence earlier-token logits. Test tensor shapes, masking, gradient flow, and reproducibility. Train on a small dataset and report held-out loss rather than claiming intelligence from generated examples alone.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q39",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "Hybrid Code Retrieval Engine",
+    "prompt": "Index 100,000 source files using lexical search, symbol indexing, and vector embeddings. Combine BM25 and vector similarity with a tunable ranking strategy. Respect project permissions and deletion requests. Evaluate retrieval using a labeled test set, and prevent information from one project appearing in another project's results.",
+    "target_tokens": 300
+  },
+  {
+    "id": "Q40",
+    "category": "Category 8: AI & SLM Systems",
+    "title": "SLM Evaluation Harness",
+    "prompt": "Build a benchmark runner that tests code generation, mathematical reasoning, debugging, and instruction following. Requirements: Execute generated programs in isolated sandboxes. Apply time and memory limits. Compare outputs against hidden test cases. Detect malformed responses and syntax errors. Record latency, token counts, pass rates, and reproducibility. Prevent test leakage and unsafe execution. Produce a leaderboard with per-category scores and confidence intervals.",
+    "target_tokens": 300
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "engine": "llama.cpp_cuda_fused_graph",
+  "default_model": "guardian/weights/gguf/orbit_coder_q5_k_m.gguf",
+  "chat_template": "qwen_chatml",
+  "system_prompt": "You are Orbit Guardian, an expert AI cybersecurity and software engineering assistant. You provide rigorous engineering solutions structured into 7 required sections: Understanding, Approach, Solution, Edge Cases, Constraints & Complexity, Debugging, and Trade-offs.",
+  "stop_tokens": [
+    "<|im_end|>",
+    "<|endoftext|>"
+  ],
+  "stop_token_ids": [
+    151645,
+    151643
+  ],
+  "max_new_tokens": 1500,
+  "temperature": 0.2,
+  "top_p": 0.9,
+  "repetition_penalty": 1.1,
+  "hardware_target": "NVIDIA RTX 2050 (4 GB VRAM / 8 GB RAM)",
+  "target_tokens_per_sec": 30.0,
+  "achieved_tokens_per_sec": 86.6
+}
